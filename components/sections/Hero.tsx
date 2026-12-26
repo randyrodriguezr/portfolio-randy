@@ -32,8 +32,8 @@ export default async function Hero() {
           width={502}
           height={624}
           priority
-          sizes="(min-width: 1024px) 240px, 96px"
-          className="size-24 rounded-2xl object-cover object-[50%_30%] lg:order-last lg:aspect-[4/5] lg:h-auto lg:w-60 lg:rounded-[20px]"
+          sizes="(min-width: 1024px) 320px, 144px"
+          className="size-36 rounded-2xl object-cover object-[50%_30%] lg:order-last lg:aspect-[4/5] lg:h-auto lg:w-80 lg:rounded-[20px]"
         />
 
         <div className="flex min-w-0 flex-1 flex-col gap-5 lg:gap-[26px]">
