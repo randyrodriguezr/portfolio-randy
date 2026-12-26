@@ -1,0 +1,13 @@
+{
+  "name": "Figma",
+  "category": "Herramientas",
+  "icon": "/images/tecnologias/figma/icon.svg",
+  "level": 4,
+  "years": 2,
+  "description": "Diseño UI/UX.",
+  "projects": [
+    "Portafolio Personal",
+    "TFM ERP"
+  ],
+  "order": 270
+}

@@ -1,6 +1,6 @@
 export interface Experience {
 
-    id: number;
+    id: string;
 
     company: string;
 
@@ -14,10 +14,10 @@ export interface Experience {
 
     description: string;
 
-    technologies: string[];
+    technologies: readonly string[];
 
-    responsibilities: string[];
+    responsibilities: readonly string[];
 
-    url?: string;
+    url: string | null;
 
 }

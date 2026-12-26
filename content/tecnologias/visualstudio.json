@@ -1,0 +1,12 @@
+{
+  "name": "Visual Studio",
+  "category": "Herramientas",
+  "icon": "/images/tecnologias/visualstudio/icon.svg",
+  "level": 5,
+  "years": 6,
+  "description": "IDE Microsoft.",
+  "projects": [
+    "Aplicaciones .NET"
+  ],
+  "order": 290
+}

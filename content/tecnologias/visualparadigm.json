@@ -1,0 +1,13 @@
+{
+  "name": "Visual Paradigm",
+  "category": "Herramientas",
+  "icon": "/images/tecnologias/visualparadigm/icon.svg",
+  "level": 4,
+  "years": 4,
+  "description": "Modelado UML.",
+  "projects": [
+    "TFM ERP",
+    "Proyectos Académicos"
+  ],
+  "order": 350
+}

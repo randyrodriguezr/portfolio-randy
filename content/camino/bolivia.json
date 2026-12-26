@@ -1,0 +1,40 @@
+{
+  "title": "Viaje a Bolivia",
+  "subtitle": "La Paz • Uyuni",
+  "year": "2025",
+  "date": "2025",
+  "location": "La Paz y Uyuni, Bolivia",
+  "category": "Viajes",
+  "icon": "avion-despegando",
+  "description": "Un viaje que combinó ciudad y naturaleza, desde La Paz hasta el imponente Salar de Uyuni.",
+  "details": "Visité La Paz y el Salar de Uyuni, dos destinos que muestran contrastes únicos de Bolivia: la vida urbana en altura de la capital administrativa y la inmensidad del desierto de sal más grande del mundo. Una experiencia que reforzó mi gusto por descubrir nuevos paisajes y culturas.",
+  "image": "/images/camino/bolivia/image.webp",
+  "gallery": [
+    "/images/camino/bolivia/gallery/0.webp",
+    "/images/camino/bolivia/gallery/1.webp",
+    "/images/camino/bolivia/gallery/2.webp",
+    "/images/camino/bolivia/gallery/3.webp"
+  ],
+  "learnings": [
+    "Adaptación",
+    "Planificación",
+    "Respeto por nuevas culturas",
+    "Crecimiento personal"
+  ],
+  "stats": [
+    {
+      "label": "Ciudades",
+      "value": "2"
+    },
+    {
+      "label": "País",
+      "value": "Bolivia"
+    },
+    {
+      "label": "Año",
+      "value": "2025"
+    }
+  ],
+  "reflection": "De La Paz al Salar de Uyuni descubrí paisajes que parecían de otro planeta. Este viaje reforzó algo que ya sabía pero no siempre practicaba: la mejor forma de crecer es exponerme a lo desconocido, aunque implique salir de mi zona de confort.",
+  "order": 40
+}

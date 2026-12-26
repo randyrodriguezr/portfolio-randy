@@ -1,0 +1,25 @@
+{
+  "company": "EXP. E IMP. MANOBAL C. LTDA.",
+  "position": "Software Engineer",
+  "location": "Quevedo, Ecuador",
+  "start": "01/2022",
+  "end": "Actualidad",
+  "description": "Desarrollo y mantenimiento del ERP T4ALL para las empresas del Grupo Manobanda, participando en múltiples módulos de negocio.",
+  "technologies": [
+    "Java",
+    "PrimeFaces",
+    "JSF",
+    "SQL Server",
+    "JasperReports"
+  ],
+  "responsibilities": [
+    "Desarrollo de módulos de Recursos Humanos.",
+    "Desarrollo de Contabilidad.",
+    "Desarrollo de Inventarios y Kardex.",
+    "Implementación de Vales de Caja.",
+    "Desarrollo de Compras y Bodegas.",
+    "Optimización de procedimientos almacenados en SQL Server.",
+    "Mantenimiento y evolución del ERP empresarial."
+  ],
+  "order": 40
+}

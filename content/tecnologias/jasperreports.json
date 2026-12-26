@@ -1,0 +1,12 @@
+{
+  "name": "JasperReports",
+  "category": "Herramientas",
+  "icon": "/images/tecnologias/jasperreports/icon.svg",
+  "level": 5,
+  "years": 5,
+  "description": "Generación de reportes.",
+  "projects": [
+    "ERP T4ALL"
+  ],
+  "order": 310
+}

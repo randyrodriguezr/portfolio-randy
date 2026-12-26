@@ -1,0 +1,38 @@
+{
+  "title": "Media Maratón Quito 21K",
+  "subtitle": "Mi primer medio maratón",
+  "year": "2026",
+  "date": "31 de mayo de 2026",
+  "location": "Quito, Ecuador",
+  "category": "Running",
+  "icon": "medalla",
+  "description": "Completé mi primera carrera oficial de 21 kilómetros \n en la ciudad de Quito.",
+  "details": "La Media Maratón Quito 21K representó uno de los mayores retos deportivos que he afrontado. La altitud de la ciudad hizo que la competencia fuera aún más exigente, poniendo a prueba mi resistencia física y mental. Cruzar la meta fue el resultado de meses de disciplina, entrenamiento y perseverancia.",
+  "image": "/images/camino/running/image.webp",
+  "gallery": [
+    "/images/camino/running/gallery/0.webp",
+    "/images/camino/running/gallery/1.webp"
+  ],
+  "learnings": [
+    "Disciplina",
+    "Constancia",
+    "Perseverancia",
+    "Resiliencia"
+  ],
+  "stats": [
+    {
+      "label": "Distancia",
+      "value": "21.1 km"
+    },
+    {
+      "label": "Ciudad",
+      "value": "Quito"
+    },
+    {
+      "label": "Año",
+      "value": "2026"
+    }
+  ],
+  "reflection": "Correr 21K en altitud me enseñó que la preparación mental pesa tanto como la física. Cruzar la meta reforzó mi confianza para afrontar otros retos, dentro y fuera del deporte.",
+  "order": 10
+}

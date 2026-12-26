@@ -1,0 +1,13 @@
+{
+  "name": "TypeScript",
+  "category": "Frontend",
+  "icon": "/images/tecnologias/typescript/icon.svg",
+  "level": 4,
+  "years": 3,
+  "description": "Desarrollo tipado.",
+  "projects": [
+    "Portafolio Personal",
+    "Factura Club"
+  ],
+  "order": 90
+}

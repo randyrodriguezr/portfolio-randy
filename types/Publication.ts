@@ -1,6 +1,6 @@
 
 export interface Publication {
-  id: number;
+  id: string;
   title: string;
   year: number;
   location: string;

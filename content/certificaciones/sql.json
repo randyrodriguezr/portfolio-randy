@@ -1,0 +1,17 @@
+{
+  "title": "SQL",
+  "institution": "Coach Group Ecuador",
+  "type": "Curso",
+  "location": "Ecuador",
+  "start": "2026",
+  "end": "2026",
+  "description": "Curso orientado al diseño y consulta de bases de datos relacionales mediante SQL, incluyendo consultas, funciones, procedimientos y optimización de consultas.",
+  "technologies": [
+    "SQL",
+    "Bases de Datos",
+    "Consultas",
+    "SQL Server"
+  ],
+  "image": "/images/certificaciones/sql/image.webp",
+  "order": 60
+}

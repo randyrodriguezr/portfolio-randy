@@ -1,0 +1,20 @@
+{
+  "company": "Universidad Técnica Estatal de Quevedo",
+  "position": "Instructor",
+  "location": "Quevedo, Ecuador",
+  "start": "11/2025",
+  "end": "12/2025",
+  "description": "Instructor del curso de Bases de Datos organizado por la carrera de Ingeniería en Software.",
+  "technologies": [
+    "SQL",
+    "PostgreSQL",
+    "Bases de Datos",
+    "Visual Paradigm"
+  ],
+  "responsibilities": [
+    "Impartición de clases teóricas y prácticas.",
+    "Diseño de material didáctico.",
+    "Enseñanza de modelado y consultas SQL."
+  ],
+  "order": 50
+}

@@ -1,0 +1,35 @@
+{
+  "title": "Graduación como Ingeniero en Sistemas",
+  "subtitle": "Una meta cumplida",
+  "year": "2022",
+  "date": "2022",
+  "location": "Ecuador",
+  "category": "Educación",
+  "icon": "graduacion",
+  "description": "Me gradué como Ingeniero en Sistemas, cerrando una etapa llena de aprendizajes, retos y grandes personas.",
+  "details": "En 2022 me gradué como Ingeniero en Sistemas, después de un camino con muchos altibajos, tropiezos y logros. Durante esos años conocí a compañeros y profesores que me apoyaron en momentos difíciles y que fueron clave para llegar hasta el final. Fue una etapa trascendente en mi vida, no solo por lo académico, sino por todo lo que aprendí sobre disciplina, perseverancia y el valor de no rendirme.",
+  "image": "/images/camino/graduacion/image.webp",
+  "gallery": [
+    "/images/camino/graduacion/gallery/0.webp",
+    "/images/camino/graduacion/gallery/1.webp"
+  ],
+  "learnings": [
+    "Perseverancia",
+    "Disciplina",
+    "Trabajo en equipo",
+    "Resiliencia",
+    "Gestión del tiempo"
+  ],
+  "stats": [
+    {
+      "label": "Graduación",
+      "value": "2022"
+    },
+    {
+      "label": "Título",
+      "value": "Ingeniero en Sistemas"
+    }
+  ],
+  "reflection": "Esta etapa me enseñó que las metas importantes casi nunca son un camino recto. Hubo tropiezos que en su momento se sintieron como retrocesos, pero que hoy entiendo como parte del proceso. Lo que más valoro no es solo el título, sino a las personas que conocí en el camino: compañeros y profesores que me apoyaron en los momentos difíciles y que hicieron que esta etapa fuera mucho más que una carrera universitaria.",
+  "order": 70
+}

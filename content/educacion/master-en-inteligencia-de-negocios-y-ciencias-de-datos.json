@@ -1,0 +1,16 @@
+{
+  "degree": "Máster en Inteligencia de Negocios y Ciencias de Datos",
+  "institution": "Universidad Espíritu Santo",
+  "location": "Guayaquil, Ecuador",
+  "start": "2026",
+  "end": "En curso",
+  "description": "Programa enfocado en inteligencia de negocios, análisis de datos, minería de datos, visualización y apoyo a la toma de decisiones mediante herramientas analíticas.",
+  "technologies": [
+    "Power BI",
+    "Python",
+    "Machine Learning",
+    "Data Analytics",
+    "Business Intelligence"
+  ],
+  "order": 40
+}

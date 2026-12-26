@@ -1,0 +1,12 @@
+{
+  "name": "MongoDB",
+  "category": "Base de Datos",
+  "icon": "/images/tecnologias/mongodb/icon.svg",
+  "level": 2,
+  "years": 1,
+  "description": "Base de datos NoSQL.",
+  "projects": [
+    "Prácticas"
+  ],
+  "order": 230
+}

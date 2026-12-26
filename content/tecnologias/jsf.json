@@ -1,0 +1,12 @@
+{
+  "name": "JSF",
+  "category": "Frameworks",
+  "icon": "/images/tecnologias/jsf/icon.svg",
+  "level": 5,
+  "years": 5,
+  "description": "Java Server Faces.",
+  "projects": [
+    "ERP T4ALL"
+  ],
+  "order": 170
+}

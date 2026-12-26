@@ -2,14 +2,17 @@
 
 import { useState } from "react";
 
-import { projects } from "@/data/projects";
 import { Project } from "@/types/Project";
 
 import SectionTitle from "../ui/SectionTitle";
 import ProjectCard from "../cards/ProjectCard";
 import ProjectViewer from "../modals/ProjectViewer";
 
-export default function Projects() {
+interface ProjectsProps {
+  projects: Project[];
+}
+
+export default function Projects({ projects }: ProjectsProps) {
 
   const [selectedProject, setSelectedProject] =
     useState<Project | null>(null);

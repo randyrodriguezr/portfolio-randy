@@ -1,6 +1,7 @@
 "use client";
 
 import { Calendar, MapPin, ArrowRight } from "lucide-react";
+import { achievementIcons } from "@/lib/achievement-icons";
 import { Achievement } from "@/types/Achievement";
 
 interface AchievementTimelineItemProps {
@@ -15,7 +16,7 @@ export default function AchievementTimelineItem({
     onClick,
 }: AchievementTimelineItemProps) {
 
-    const Icon = achievement.icon;
+    const Icon = achievementIcons[achievement.icon].icon;
 
     return (
 
@@ -91,7 +92,8 @@ export default function AchievementTimelineItem({
                     className="
         relative
         z-20
-        w-[430px]
+        w-full
+        max-w-[430px]
         min-h-[260px]
         rounded-2xl
         bg-white

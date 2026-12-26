@@ -1,0 +1,12 @@
+{
+  "name": "GitHub",
+  "category": "Herramientas",
+  "icon": "/images/tecnologias/github/icon.svg",
+  "level": 5,
+  "years": 5,
+  "description": "Repositorios Git.",
+  "projects": [
+    "Portafolio Personal"
+  ],
+  "order": 250
+}

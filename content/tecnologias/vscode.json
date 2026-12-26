@@ -1,0 +1,12 @@
+{
+  "name": "VS Code",
+  "category": "Herramientas",
+  "icon": "/images/tecnologias/vscode/icon.svg",
+  "level": 5,
+  "years": 6,
+  "description": "Editor de código.",
+  "projects": [
+    "Todos los proyectos recientes"
+  ],
+  "order": 300
+}

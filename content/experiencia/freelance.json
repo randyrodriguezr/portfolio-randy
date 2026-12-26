@@ -1,0 +1,31 @@
+{
+  "company": "Freelance",
+  "position": "Software Engineer",
+  "location": "Ecuador",
+  "start": "01/2018",
+  "end": "Actualidad",
+  "description": "Desarrollo de aplicaciones web, móviles e integración de soluciones IoT para instituciones educativas, organismos públicos y proyectos de investigación.",
+  "technologies": [
+    "Java",
+    "Android",
+    "Firebase",
+    "Google ML Kit",
+    "OCR",
+    "IoT",
+    "Arduino",
+    "ESP32",
+    "REST API",
+    "SQLite",
+    "PostgreSQL"
+  ],
+  "responsibilities": [
+    "Desarrollo de aplicaciones móviles con enfoque en salud digital.",
+    "Diseño e implementación de sistemas para la gestión de atención médica a personas mayores mediante tecnologías IoT.",
+    "Desarrollo de una aplicación móvil para la gestión de estacionamientos de la Universidad Técnica Estatal de Quevedo utilizando reconocimiento óptico de caracteres (OCR) para la identificación automática de vehículos.",
+    "Desarrollo de una aplicación móvil para la gestión de los parqueaderos de la Dirección Nacional de Educación de la Policía Nacional (DINAE).",
+    "Diseño e integración de servicios backend y bases de datos.",
+    "Implementación de interfaces de usuario enfocadas en experiencia y usabilidad.",
+    "Participación en proyectos de investigación y desarrollo de soluciones tecnológicas."
+  ],
+  "order": 60
+}

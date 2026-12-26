@@ -1,0 +1,24 @@
+{
+  "title": "Sistema de Control Vehicular con OCR",
+  "subtitle": "Reconocimiento Óptico de Caracteres",
+  "description": "Aplicación desarrollada para controlar el ingreso y salida de vehículos en los parqueaderos de la Universidad Técnica Estatal de Quevedo mediante reconocimiento automático de placas.",
+  "category": "Investigación",
+  "company": "Universidad Técnica Estatal de Quevedo",
+  "location": "Quevedo, Ecuador",
+  "start": "2019",
+  "end": "2019",
+  "technologies": [
+    "Android Studio",
+    "Java",
+    "OCR",
+    "SQLite"
+  ],
+  "image": "/images/proyectos/ocr/image.webp",
+  "gallery": [
+    "/images/proyectos/ocr/gallery/0.webp"
+  ],
+  "article": "https://n9.cl/2dezr",
+  "responsibilities": [],
+  "featured": true,
+  "order": 30
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Android Studio",
+  "category": "Herramientas",
+  "icon": "/images/tecnologias/androidstudio/icon.svg",
+  "level": 3,
+  "years": 2,
+  "description": "Desarrollo Android.",
+  "projects": [
+    "Aplicaciones Móviles"
+  ],
+  "order": 340
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Git",
+  "category": "Herramientas",
+  "icon": "/images/tecnologias/git/icon.svg",
+  "level": 5,
+  "years": 6,
+  "description": "Control de versiones.",
+  "projects": [
+    "Todos los proyectos"
+  ],
+  "order": 240
+}

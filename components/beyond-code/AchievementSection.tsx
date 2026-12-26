@@ -7,7 +7,7 @@ import SectionTitle from "../ui/SectionTitle";
 import AchievementTimelineItem from "./AchievementTimelineItem";
 import AchievementModal from "./AchievementModal";
 
-import { achievements } from "@/data/achievements";
+import { Achievement } from "@/types/Achievement";
 
 // Extrae el primer año numérico de un string (soporta "2025", "2022 - Actualidad", etc.)
 function getYear(year: string): number {
@@ -18,11 +18,19 @@ function getYear(year: string): number {
 
 }
 
-const sortedAchievements = [...achievements].sort(
-    (a, b) => getYear(b.year) - getYear(a.year)
-);
+interface AchievementSectionProps {
 
-export default function AchievementSection() {
+    achievements: Achievement[];
+
+}
+
+export default function AchievementSection({
+    achievements,
+}: AchievementSectionProps) {
+
+    const sortedAchievements = [...achievements].sort(
+        (a, b) => getYear(b.year) - getYear(a.year)
+    );
 
     const [activeIndex, setActiveIndex] =
         useState<number | null>(null);

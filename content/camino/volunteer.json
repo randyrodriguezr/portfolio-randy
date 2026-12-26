@@ -1,0 +1,40 @@
+{
+  "title": "Voluntariado",
+  "subtitle": "Aquí Estoy Chat",
+  "year": "2025",
+  "date": "Febrero - Abril 2025",
+  "location": "Modalidad virtual",
+  "category": "Voluntariado",
+  "icon": "voluntariado",
+  "description": "Durante tres meses brindé acompañamiento emocional y escucha activa como voluntario.",
+  "details": "Entre febrero y abril de 2025 participé como voluntario en Aquí Estoy Chat, una iniciativa de apoyo emocional. Mi labor consistía en ofrecer escucha activa, contención emocional y orientación inicial a personas que buscaban un espacio seguro para expresar sus preocupaciones. Esta experiencia fortaleció mi empatía, comunicación y compromiso con el bienestar de los demás.",
+  "image": "/images/camino/volunteer/image.webp",
+  "gallery": [
+    "/images/camino/volunteer/gallery/0.webp",
+    "/images/camino/volunteer/gallery/1.webp",
+    "/images/camino/volunteer/gallery/2.webp"
+  ],
+  "learnings": [
+    "Empatía",
+    "Escucha activa",
+    "Comunicación",
+    "Responsabilidad",
+    "Inteligencia emocional"
+  ],
+  "stats": [
+    {
+      "label": "Duración",
+      "value": "3 meses"
+    },
+    {
+      "label": "Modalidad",
+      "value": "Virtual"
+    },
+    {
+      "label": "Año",
+      "value": "2025"
+    }
+  ],
+  "reflection": "Ser voluntario en Aquí Estoy Chat me enseñó que escuchar de verdad es una habilidad que se entrena, no algo que simplemente se tiene. Acompañar a otras personas en momentos difíciles fortaleció mi empatía y me hizo más consciente de cómo comunico las cosas, algo que hoy también aplico trabajando en equipo.",
+  "order": 50
+}

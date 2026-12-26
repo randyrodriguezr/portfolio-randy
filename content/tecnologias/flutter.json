@@ -1,0 +1,12 @@
+{
+  "name": "Flutter",
+  "category": "Frameworks",
+  "icon": "/images/tecnologias/flutter/icon.svg",
+  "level": 2,
+  "years": 1,
+  "description": "Aplicaciones móviles.",
+  "projects": [
+    "Proyectos Académicos"
+  ],
+  "order": 190
+}

@@ -2,9 +2,11 @@ import Card from "../ui/Card";
 import SectionTitle from "../ui/SectionTitle";
 import ExperienceCard from "../cards/ExperienceCard";
 
-import { experiences } from "@/data/experience";
+import { getExperiences } from "@/lib/content";
 
-export default function Experience() {
+export default async function Experience() {
+  const experiences = await getExperiences();
+
   return (
     <section id="experiencia">
 

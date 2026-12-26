@@ -1,0 +1,17 @@
+{
+  "degree": "Ingeniero en Sistemas",
+  "institution": "Universidad Técnica Estatal de Quevedo",
+  "location": "Quevedo, Ecuador",
+  "start": "2015",
+  "end": "2022",
+  "description": "Formación profesional en ingeniería de sistemas, con énfasis en desarrollo de software, bases de datos, redes, ingeniería de software y gestión de proyectos tecnológicos.",
+  "technologies": [
+    "Java",
+    "C#",
+    ".NET",
+    "SQL Server",
+    "MySQL",
+    "Ingeniería de Software"
+  ],
+  "order": 20
+}

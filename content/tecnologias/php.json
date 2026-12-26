@@ -1,0 +1,13 @@
+{
+  "name": "PHP",
+  "category": "Backend",
+  "icon": "/images/tecnologias/php/icon.svg",
+  "level": 4,
+  "years": 5,
+  "description": "Desarrollo de aplicaciones web.",
+  "projects": [
+    "Sistema de Inventario",
+    "TFM ERP"
+  ],
+  "order": 40
+}

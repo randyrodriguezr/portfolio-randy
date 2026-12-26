@@ -1,0 +1,13 @@
+{
+  "name": "C#",
+  "category": "Backend",
+  "icon": "/images/tecnologias/csharp/icon.svg",
+  "level": 5,
+  "years": 6,
+  "description": "Desarrollo de aplicaciones con C#.",
+  "projects": [
+    "Aplicaciones Académicas",
+    "Proyectos Personales"
+  ],
+  "order": 20
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Laravel",
+  "category": "Frameworks",
+  "icon": "/images/tecnologias/laravel/icon.svg",
+  "level": 4,
+  "years": 3,
+  "description": "Framework PHP.",
+  "projects": [
+    "TFM ERP"
+  ],
+  "order": 160
+}

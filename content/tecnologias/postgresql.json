@@ -1,0 +1,12 @@
+{
+  "name": "PostgreSQL",
+  "category": "Base de Datos",
+  "icon": "/images/tecnologias/postgresql/icon.svg",
+  "level": 4,
+  "years": 3,
+  "description": "Base de datos relacional.",
+  "projects": [
+    "TFM ERP"
+  ],
+  "order": 210
+}

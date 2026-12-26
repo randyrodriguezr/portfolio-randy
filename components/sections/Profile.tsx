@@ -1,9 +1,7 @@
 import Card from "../ui/Card";
 import ProfileStatCard from "../cards/ProfileStatCard";
 import SectionTitle from "../ui/SectionTitle";
-import { experiences } from "@/data/experience";
-import { projects } from "@/data/projects";
-import { publications } from "@/data/publications";
+import { getExperiences, getProjects, getPublications } from "@/lib/content";
 import {
   BriefcaseBusiness,
   FolderGit2,
@@ -11,7 +9,12 @@ import {
 } from "lucide-react";
 
 
-export default function Profile() {
+export default async function Profile() {
+  const [experiences, projects, publications] = await Promise.all([
+    getExperiences(),
+    getProjects(),
+    getPublications(),
+  ]);
   const currentYear = new Date().getFullYear();
   const firstExperience = Math.min(
     ...experiences.map((exp) => {

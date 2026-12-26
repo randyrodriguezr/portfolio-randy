@@ -1,0 +1,36 @@
+{
+  "title": "DRAMAS+",
+  "subtitle": "Comunidad de dramas asiáticos desde 2012",
+  "year": "2012",
+  "date": "Desde 2012",
+  "location": "Modalidad virtual",
+  "category": "Comunidad",
+  "icon": "voluntariado",
+  "description": "Un blog que empecé por afición y que con los años se convirtió en un punto de encuentro para una comunidad de amantes de los dramas.",
+  "details": "Desde 2012 mantengo DRAMAS+, un blog dedicado a compartir K-Dramas, Lakorns, dramas BL, GL y contenido en audio latino. Lo que comenzó como un espacio personal para compartir lo que veía se transformó, con los años, en una comunidad donde he conocido a muchísimas personas de distintos países, todas unidas por el gusto por estas historias. He recibido mensajes de personas agradeciendo por descubrir un drama que las marcó, y he construido amistades genuinas alrededor de este proyecto que sigue activo hasta hoy.",
+  "image": "/images/camino/dramas/image.webp",
+  "gallery": [
+    "/images/camino/dramas/gallery/0.webp",
+    "/images/camino/dramas/gallery/1.webp",
+    "/images/camino/dramas/gallery/2.webp"
+  ],
+  "learnings": [
+    "Constancia",
+    "Comunidad",
+    "Comunicación",
+    "Curación de contenido",
+    "Gestión de una audiencia"
+  ],
+  "stats": [
+    {
+      "label": "Años activo",
+      "value": "12+"
+    },
+    {
+      "label": "Modalidad",
+      "value": "Virtual"
+    }
+  ],
+  "reflection": "DRAMAS+ me enseñó que un proyecto pequeño y constante puede crecer mucho más de lo que imaginas. No empecé pensando en crear una comunidad, pero con el tiempo entendí que compartir algo que amas, de forma honesta y constante, es suficiente para conectar con personas reales. Mantenerlo vivo durante más de una década me enseñó disciplina y el valor de construir algo, aunque sea poco a poco.",
+  "order": 60
+}

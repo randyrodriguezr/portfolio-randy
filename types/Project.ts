@@ -1,6 +1,6 @@
 export interface Project {
 
-    id:number;
+    id: string;
 
     title:string;
 
@@ -18,19 +18,19 @@ export interface Project {
 
     end:string;
 
-    technologies:string[];
+    technologies: readonly string[];
 
-    responsibilities:string[];
+    responsibilities: readonly string[];
 
     image:string;
 
-    gallery?:string[];
+    gallery?: readonly string[];
 
-    website?:string;
+    website: string | null;
 
-    github?:string;
+    github: string | null;
 
-    article?:string;
+    article: string | null;
 
     featured:boolean;
 

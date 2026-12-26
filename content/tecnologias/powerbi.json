@@ -1,0 +1,12 @@
+{
+  "name": "Power BI",
+  "category": "Herramientas",
+  "icon": "/images/tecnologias/powerbi/icon.svg",
+  "level": 2,
+  "years": 1,
+  "description": "Visualización de datos.",
+  "projects": [
+    "Análisis de Datos"
+  ],
+  "order": 320
+}

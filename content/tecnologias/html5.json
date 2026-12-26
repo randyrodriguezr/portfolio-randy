@@ -1,0 +1,12 @@
+{
+  "name": "HTML5",
+  "category": "Frontend",
+  "icon": "/images/tecnologias/html5/icon.svg",
+  "level": 5,
+  "years": 8,
+  "description": "Maquetación Web.",
+  "projects": [
+    "Todos los proyectos Web"
+  ],
+  "order": 110
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Tailwind CSS",
+  "category": "Frontend",
+  "icon": "/images/tecnologias/tailwindcss/icon.svg",
+  "level": 3,
+  "years": 1,
+  "description": "Framework CSS moderno.",
+  "projects": [
+    "Portafolio Personal"
+  ],
+  "order": 140
+}

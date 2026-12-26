@@ -6,10 +6,13 @@ import SectionTitle from "../ui/SectionTitle";
 import CertificationCard from "../cards/CertificationCard";
 import ImageViewer from "../modals/ImageViewer";
 
-import { certifications } from "@/data/certifications";
 import { Certification } from "@/types/Certification";
 
-export default function Certifications() {
+interface CertificationsProps {
+  certifications: Certification[];
+}
+
+export default function Certifications({ certifications }: CertificationsProps) {
   const [selectedCertification, setSelectedCertification] =
     useState<Certification | null>(null);
 

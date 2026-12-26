@@ -1,0 +1,40 @@
+{
+  "title": "Viaje a Perú",
+  "subtitle": "Lima • Cusco • Machu Picchu",
+  "year": "2024",
+  "date": "2024",
+  "location": "Lima, Cusco y Machu Picchu, Perú",
+  "category": "Viajes",
+  "icon": "avion-despegando",
+  "description": "Un recorrido por la historia y la cultura peruana, desde la capital hasta la ciudadela inca.",
+  "details": "Durante este viaje recorrí Lima, Cusco y Machu Picchu, descubriendo la riqueza histórica y cultural del Perú. Cada ciudad ofreció una perspectiva distinta: la vida moderna de la capital, el pasado inca vivo en las calles de Cusco, y la majestuosidad de Machu Picchu como cierre de la experiencia.",
+  "image": "/images/camino/peru/image.webp",
+  "gallery": [
+    "/images/camino/peru/gallery/0.webp",
+    "/images/camino/peru/gallery/1.webp",
+    "/images/camino/peru/gallery/2.webp",
+    "/images/camino/peru/gallery/3.webp"
+  ],
+  "learnings": [
+    "Adaptación",
+    "Planificación",
+    "Respeto por nuevas culturas",
+    "Crecimiento personal"
+  ],
+  "stats": [
+    {
+      "label": "Ciudades",
+      "value": "3"
+    },
+    {
+      "label": "País",
+      "value": "Perú"
+    },
+    {
+      "label": "Año",
+      "value": "2024"
+    }
+  ],
+  "reflection": "Recorrer Lima, Cusco y Machu Picchu me recordó lo valioso que es salir de la rutina y ver el mundo desde otra perspectiva. Cada ciudad tenía su propio ritmo, y aprender a moverme entre ellos con flexibilidad fue tan enriquecedor como los lugares mismos.",
+  "order": 30
+}

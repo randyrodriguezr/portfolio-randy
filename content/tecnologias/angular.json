@@ -1,0 +1,13 @@
+{
+  "name": "Angular",
+  "category": "Frontend",
+  "icon": "/images/tecnologias/angular/icon.svg",
+  "level": 4,
+  "years": 4,
+  "description": "Desarrollo de aplicaciones SPA.",
+  "projects": [
+    "Factura Club",
+    "TFM ERP"
+  ],
+  "order": 60
+}

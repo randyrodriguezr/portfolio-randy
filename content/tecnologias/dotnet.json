@@ -1,0 +1,13 @@
+{
+  "name": ".NET",
+  "category": "Backend",
+  "icon": "/images/tecnologias/dotnet/icon.svg",
+  "level": 5,
+  "years": 6,
+  "description": "Desarrollo sobre la plataforma .NET.",
+  "projects": [
+    "Aplicaciones Empresariales",
+    "Proyectos Académicos"
+  ],
+  "order": 30
+}
