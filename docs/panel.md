@@ -21,7 +21,7 @@ El sitio de Netlify debe estar conectado a este repositorio, para que se publiqu
 2. Ejecuta `npm run dev` y abre <http://127.0.0.1:3000/keystatic/setup>.
 3. En **Deployed App URL** escribe `https://portafolio-randy-rodriguez.netlify.app` y crea la GitHub App. Al terminar, instálala solo en el repositorio `portfolio-randy`.
 4. El asistente guarda cuatro claves en un archivo `.env`. No lo subas a GitHub ni lo compartas; git ya lo ignora.
-5. En Netlify, abre las variables de entorno del sitio y copia las cuatro:
+5. En Netlify, abre **Project configuration > Environment variables**, elige **Add a variable > Import from a .env file**, pega el contenido de `.env` sin los comentarios (todo lo que sigue a `#`) y pulsa **Import variables**. Deben quedar estas cuatro:
    - `KEYSTATIC_GITHUB_CLIENT_ID`
    - `KEYSTATIC_GITHUB_CLIENT_SECRET`
    - `KEYSTATIC_SECRET`
