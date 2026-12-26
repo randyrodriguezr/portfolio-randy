@@ -16,4 +16,6 @@ export interface Technology {
 
     projects: readonly string[];
 
+    featured: boolean;
+
 }

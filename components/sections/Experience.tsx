@@ -1,49 +1,44 @@
-import Card from "../ui/Card";
-import SectionTitle from "../ui/SectionTitle";
-import ExperienceCard from "../cards/ExperienceCard";
-
 import { getExperiences } from "@/lib/content";
+import { formatPeriod } from "@/lib/dates";
+
+import ExpandableList from "../ui/ExpandableList";
+import Section from "../ui/Section";
+
+/** "01/2022" → 202201, para ordenar por fecha. */
+function toSortableDate(date: string) {
+  const [month, year] = date.split("/");
+  return Number(`${year}${month}`);
+}
 
 export default async function Experience() {
-  const experiences = await getExperiences();
+  const experiences = (await getExperiences()).sort((a, b) => {
+    // Primero los trabajos actuales
+    const current = Number(b.end === "Actualidad") - Number(a.end === "Actualidad");
+    return current || toSortableDate(b.start) - toSortableDate(a.start);
+  });
 
   return (
-    <section id="experiencia">
-
-      <SectionTitle
-        title="Experiencia"
-        subtitle="Trayectoria profesional"
+    <Section id="experiencia" title="Experiencia">
+      <ExpandableList
+        initial={6}
+        initialMobile={3}
+        moreLabel="Ver toda la experiencia"
+        items={experiences.map((experience) => ({
+          id: experience.id,
+          content: (
+            <article className="grid gap-x-10 gap-y-1 border-t border-line py-5 md:grid-cols-[180px_1fr] lg:grid-cols-[200px_1fr_1.2fr] lg:py-6">
+              <p className="text-base text-muted">
+                {formatPeriod(experience.start, experience.end)}
+              </p>
+              <div>
+                <h3 className="text-xl font-semibold leading-snug">{experience.position}</h3>
+                <p className="font-medium text-brand">{experience.company}</p>
+              </div>
+              <p className="text-muted md:max-lg:col-start-2">{experience.description}</p>
+            </article>
+          ),
+        }))}
       />
-
-      <Card>
-        {[...experiences]
-          .sort((a, b) => {
-            // Primero los trabajos actuales
-            if (a.end === "Actualidad" && b.end !== "Actualidad") return -1;
-            if (a.end !== "Actualidad" && b.end === "Actualidad") return 1;
-
-            // Luego ordenar por año
-            const yearA = parseInt(a.start.split("/").pop()!);
-            const yearB = parseInt(b.start.split("/").pop()!);
-
-            if (yearA !== yearB) {
-              return yearB - yearA;
-            }
-
-            // Si es el mismo año, ordenar por mes
-            const monthA = a.start.includes("/") ? parseInt(a.start.split("/")[0]) : 1;
-            const monthB = b.start.includes("/") ? parseInt(b.start.split("/")[0]) : 1;
-
-            return monthB - monthA;
-          })
-          .map((experience) => (
-            <ExperienceCard
-              key={experience.id}
-              experience={experience}
-            />
-          ))}
-      </Card>
-
-    </section>
+    </Section>
   );
 }

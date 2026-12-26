@@ -10,5 +10,6 @@
     "ERP T4ALL",
     "Portafolio Personal"
   ],
+  "featured": true,
   "order": 100
 }

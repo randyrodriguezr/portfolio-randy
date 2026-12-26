@@ -9,7 +9,7 @@ export const usesGitHub =
   process.env.NODE_ENV !== "development" ||
   process.env.NEXT_PUBLIC_KEYSTATIC_STORAGE === "github";
 
-const NOT_SHOWN = "Se guarda, pero todavía no se muestra en el sitio.";
+const NOT_SHOWN = "Se guarda, pero no se muestra en el sitio.";
 
 const YEAR = { regex: /^\d{4}$/, message: "Escribe un año, por ejemplo 2026" };
 
@@ -83,7 +83,7 @@ export default config({
       schema: {
         degree: slug("Título"),
         institution: requiredText("Institución"),
-        location: requiredText("Ubicación"),
+        location: requiredText("Ubicación", NOT_SHOWN),
         start: fields.text({ label: "Año de inicio", validation: { isRequired: true, pattern: YEAR } }),
         end: requiredText("Fin", "Un año o «En curso»."),
         description: longText("Descripción", NOT_SHOWN),
@@ -101,7 +101,7 @@ export default config({
       schema: {
         company: slug("Empresa"),
         position: requiredText("Cargo"),
-        location: requiredText("Ubicación"),
+        location: requiredText("Ubicación", NOT_SHOWN),
         start: fields.text({
           label: "Inicio",
           description: "Mes y año, por ejemplo 01/2022.",
@@ -122,7 +122,7 @@ export default config({
           },
         }),
         description: longText("Descripción"),
-        technologies: textList("Tecnologías"),
+        technologies: textList("Tecnologías", NOT_SHOWN),
         responsibilities: textList("Responsabilidades", NOT_SHOWN),
         url: fields.url({ label: "Enlace", description: NOT_SHOWN }),
         order: order(),
@@ -138,9 +138,10 @@ export default config({
       schema: {
         title: slug("Título"),
         year: fields.integer({ label: "Año", validation: { isRequired: true } }),
-        location: requiredText("Ubicación"),
+        location: requiredText("Ubicación", NOT_SHOWN),
         type: fields.text({
           label: "Tipo",
+          description: NOT_SHOWN,
           defaultValue: "Artículo Científico",
           validation: { isRequired: true },
         }),
@@ -160,16 +161,17 @@ export default config({
         institution: requiredText("Institución"),
         type: fields.select({
           label: "Tipo",
+          description: NOT_SHOWN,
           options: (
             ["Curso", "Taller", "Licencia", "Certificación", "Certificado de Instructor"] as const
           ).map((value) => ({ label: value, value })),
           defaultValue: "Curso",
         }),
-        location: requiredText("Ubicación"),
+        location: requiredText("Ubicación", NOT_SHOWN),
         start: requiredText("Inicio"),
         end: requiredText("Fin"),
-        description: longText("Descripción"),
-        technologies: textList("Temas y tecnologías"),
+        description: longText("Descripción", NOT_SHOWN),
+        technologies: textList("Temas y tecnologías", NOT_SHOWN),
         image: image("certificaciones", "Imagen del certificado"),
         order: order(),
       },
@@ -197,7 +199,10 @@ export default config({
         github: fields.url({ label: "Repositorio de GitHub" }),
         article: fields.url({ label: "Artículo", description: NOT_SHOWN }),
         responsibilities: textList("Responsabilidades", NOT_SHOWN),
-        featured: fields.checkbox({ label: "Destacado", description: NOT_SHOWN }),
+        featured: fields.checkbox({
+          label: "Destacado",
+          description: "Los destacados van primero. En el inicio se ven cuatro sin pulsar «Ver todos».",
+        }),
         order: order(),
       },
     }),
@@ -217,17 +222,22 @@ export default config({
           ).map((value) => ({ label: value, value })),
           defaultValue: "Backend",
         }),
-        icon: image("tecnologias", "Ícono"),
+        icon: image("tecnologias", "Ícono (no se muestra en el sitio)"),
         level: fields.integer({
           label: "Nivel (1 a 5)",
+          description: NOT_SHOWN,
           validation: { isRequired: true, min: 1, max: 5 },
         }),
         years: fields.integer({
           label: "Años de experiencia",
           validation: { isRequired: true, min: 0 },
         }),
-        description: longText("Descripción"),
+        description: longText("Descripción", NOT_SHOWN),
         projects: textList("Proyectos donde la usaste", NOT_SHOWN),
+        featured: fields.checkbox({
+          label: "Destacada",
+          description: "Aparece en grande, con sus años de experiencia.",
+        }),
         order: order(),
       },
     }),
@@ -291,6 +301,20 @@ export default config({
           },
         ),
         reflection: longText("Reflexión"),
+        featured: fields.checkbox({
+          label: "Mostrar en el inicio",
+          description: "Su portada aparece en la página principal. Se ven mejor cuatro.",
+        }),
+        focus: fields.select({
+          label: "Encuadre de la portada",
+          description: "Qué parte de la foto se conserva cuando se recorta.",
+          options: [
+            { label: "Izquierda", value: "izquierda" },
+            { label: "Centro", value: "centro" },
+            { label: "Derecha", value: "derecha" },
+          ],
+          defaultValue: "centro",
+        }),
         order: order(),
       },
     }),

@@ -1,54 +1,24 @@
-import Navbar from "@/components/layout/Navbar";
-import MainLayout from "@/components/layout/MainLayout";
-
-import Profile from "@/components/sections/Profile";
-import Education from "@/components/sections/Education";
 import Experience from "@/components/sections/Experience";
-import Publications from "@/components/sections/Publications";
-import Certifications from "@/components/sections/Certifications";
+import Formation from "@/components/sections/Formation";
+import Hero from "@/components/sections/Hero";
+import Journey from "@/components/sections/Journey";
 import Projects from "@/components/sections/Projects";
+import Publications from "@/components/sections/Publications";
 import Technologies from "@/components/sections/Technologies";
-
-import { getCertifications, getProjects } from "@/lib/content";
+import { getProjects } from "@/lib/content";
 
 export default async function Home() {
-
-  const [certifications, projects] = await Promise.all([
-    getCertifications(),
-    getProjects(),
-  ]);
+  const projects = await getProjects();
 
   return (
-
-    <MainLayout
-      top={
-        <>
-          <Navbar />
-          <div className="mt-8">
-            <Profile />
-          </div>
-        </>
-      }
-    >
-
-      <div className="mt-8">
-
-        <Education />
-        <br />
-        <Experience />
-        <br />
-        <Publications />
-        <br />
-        <Certifications certifications={certifications} />
-         <br />
-         <Projects projects={projects} />
-         <br />
-         <Technologies />
-
-      </div>
-
-    </MainLayout>
-
+    <>
+      <Hero />
+      <Projects projects={projects} />
+      <Experience />
+      <Technologies />
+      <Publications />
+      <Formation />
+      <Journey />
+    </>
   );
-
 }

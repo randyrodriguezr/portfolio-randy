@@ -35,5 +35,7 @@
     }
   ],
   "reflection": "Viajar me recuerda que el mundo es mucho más grande de lo que imaginamos. Estar frente al Cristo Redentor me hizo valorar cada paso que me llevó hasta ahí y me motivó a seguir conociendo nuevos lugares.",
+  "featured": true,
+  "focus": "centro",
   "order": 80
 }
