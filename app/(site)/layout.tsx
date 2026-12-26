@@ -1,44 +1,30 @@
 import type { Metadata } from "next";
-import localFont from "next/font/local";
+import { Outfit } from "next/font/google";
 import "./globals.css";
 
 import Footer from "@/components/layout/Footer";
+import Header from "@/components/layout/Header";
 
-const centuryGothic = localFont({
-  src: [
-    {
-      path: "../fonts/centurygothic.ttf",
-      weight: "400",
-      style: "normal",
-    },
-    {
-      path: "../fonts/centurygothic_bold.ttf",
-      weight: "700",
-      style: "normal",
-    },
-  ],
+const outfit = Outfit({
+  subsets: ["latin"],
+  variable: "--font-outfit",
 });
 
-export const metadata = {
+export const metadata: Metadata = {
   title: "Randy Rodríguez",
   description: "Software Engineer | Full Stack Developer",
 };
+
 export default function RootLayout({
   children,
 }: Readonly<{
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="es">
-      <body className={centuryGothic.className}>
-    
-
-        <main>
-
-            {children}
-
-        </main>
-
+    <html lang="es" className={outfit.variable}>
+      <body className="font-sans text-[17px] leading-relaxed antialiased">
+        <Header />
+        <main>{children}</main>
         <Footer />
       </body>
     </html>

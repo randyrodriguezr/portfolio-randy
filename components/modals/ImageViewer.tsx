@@ -62,6 +62,7 @@ export default function ImageViewer({
 
           <button
             onClick={onClose}
+            aria-label="Cerrar"
             className="rounded-lg p-2 text-white transition hover:bg-zinc-800"
           >
             <X size={22} />
@@ -85,6 +86,7 @@ export default function ImageViewer({
 
                 <button
                   onClick={() => zoomIn()}
+                  aria-label="Acercar"
                   className="rounded-xl bg-zinc-800 p-3 text-white shadow-lg transition hover:bg-zinc-700"
                 >
                   <ZoomIn size={20} />
@@ -92,6 +94,7 @@ export default function ImageViewer({
 
                 <button
                   onClick={() => zoomOut()}
+                  aria-label="Alejar"
                   className="rounded-xl bg-zinc-800 p-3 text-white shadow-lg transition hover:bg-zinc-700"
                 >
                   <ZoomOut size={20} />
@@ -99,6 +102,7 @@ export default function ImageViewer({
 
                 <button
                   onClick={() => resetTransform()}
+                  aria-label="Restablecer tamaño"
                   className="rounded-xl bg-zinc-800 p-3 text-white shadow-lg transition hover:bg-zinc-700"
                 >
                   <RotateCcw size={20} />

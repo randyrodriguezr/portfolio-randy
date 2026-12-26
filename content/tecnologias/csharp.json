@@ -9,5 +9,6 @@
     "Aplicaciones Académicas",
     "Proyectos Personales"
   ],
+  "featured": true,
   "order": 20
 }

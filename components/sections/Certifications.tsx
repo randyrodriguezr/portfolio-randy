@@ -1,68 +1,57 @@
 "use client";
 
-import { useState } from "react";
+import { useCallback, useState } from "react";
 
-import SectionTitle from "../ui/SectionTitle";
-import CertificationCard from "../cards/CertificationCard";
+import { formatPeriod } from "@/lib/dates";
+import type { Certification } from "@/types/Certification";
+
 import ImageViewer from "../modals/ImageViewer";
-
-import { Certification } from "@/types/Certification";
+import ExpandableList from "../ui/ExpandableList";
 
 interface CertificationsProps {
   certifications: Certification[];
 }
 
 export default function Certifications({ certifications }: CertificationsProps) {
-  const [selectedCertification, setSelectedCertification] =
-    useState<Certification | null>(null);
-
-  const handleView = (certification: Certification) => {
-    setSelectedCertification(certification);
-  };
-
-  const handleClose = () => {
-    setSelectedCertification(null);
-  };
+  const [selected, setSelected] = useState<Certification | null>(null);
+  const close = useCallback(() => setSelected(null), []);
 
   return (
-    <section
-      id="certificaciones"
-      className="space-y-10"
-    >
-      <SectionTitle
-        title="Licencias y Certificaciones"
-        subtitle="Formación continua, cursos especializados y licencias profesionales obtenidas a lo largo de mi trayectoria."
+    <>
+      <ExpandableList
+        initial={4}
+        moreLabel={`Ver las ${certifications.length} certificaciones`}
+        items={certifications.map((certification) => ({
+          id: certification.id,
+          content: (
+            <button
+              type="button"
+              onClick={() => setSelected(certification)}
+              className="group flex w-full cursor-pointer items-center justify-between gap-4 border-t border-line py-4 text-left"
+            >
+              <span>
+                <span className="block text-lg font-semibold leading-snug group-hover:text-brand">
+                  {certification.title}
+                </span>
+                <span className="mt-1 block text-base text-muted">
+                  {certification.institution} ·{" "}
+                  {formatPeriod(certification.start, certification.end)}
+                </span>
+              </span>
+              <span className="shrink-0 text-base font-semibold text-brand underline underline-offset-4">
+                Ver
+              </span>
+            </button>
+          ),
+        }))}
       />
-
-      <div
-        className="
-          grid
-          grid-cols-1
-          sm:grid-cols-2
-          lg:grid-cols-3
-          2xl:grid-cols-4
-          gap-6
-        "
-      >
-        {certifications.map((certification) => (
-          <CertificationCard
-            key={certification.id}
-            certification={certification}
-            onView={handleView}
-          />
-        ))}
-      </div>
 
       <ImageViewer
-        open={selectedCertification !== null}
-        images={
-          selectedCertification?.image
-            ? [selectedCertification.image]
-            : []
-        }
-        title={selectedCertification?.title}
-        onClose={handleClose}
+        open={selected !== null}
+        images={selected ? [selected.image] : []}
+        title={selected?.title}
+        onClose={close}
       />
-    </section>
+    </>
   );
 }

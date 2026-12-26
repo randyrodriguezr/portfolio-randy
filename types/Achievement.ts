@@ -42,4 +42,8 @@ export interface Achievement {
 
     reflection?: string;
 
+    featured: boolean;
+
+    focus: "izquierda" | "centro" | "derecha";
+
 }
