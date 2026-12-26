@@ -27,13 +27,13 @@ export default async function Hero() {
     <section className="px-5 pb-12 pt-6 md:px-10 lg:px-16 lg:pb-[88px] lg:pt-16">
       <div className="mx-auto flex max-w-[1200px] flex-col gap-5 lg:flex-row lg:items-center lg:gap-16">
         <Image
-          src="/profile/retrato.webp"
-          alt="Randy Rodríguez con camisa blanca, chaleco y corbata"
-          width={1200}
-          height={1625}
+          src="/profile/profile.jpg"
+          alt="Randy Rodríguez con camisa blanca y corbata"
+          width={502}
+          height={624}
           priority
-          sizes="(min-width: 1024px) 380px, 112px"
-          className="size-28 rounded-2xl object-cover object-[50%_12%] lg:order-last lg:aspect-[4/5] lg:h-auto lg:w-[380px] lg:rounded-[20px]"
+          sizes="(min-width: 1024px) 240px, 96px"
+          className="size-24 rounded-2xl object-cover object-[50%_30%] lg:order-last lg:aspect-[4/5] lg:h-auto lg:w-60 lg:rounded-[20px]"
         />
 
         <div className="flex min-w-0 flex-1 flex-col gap-5 lg:gap-[26px]">
