@@ -1,0 +1,17 @@
+{
+  "title": "Conferencia - Taller en Relaciones Humanas",
+  "institution": "Experti International / Corporación PEC",
+  "type": "Taller",
+  "location": "Quevedo, Ecuador",
+  "start": "2023",
+  "end": "2023",
+  "description": "Conferencia y taller enfocados en el fortalecimiento de habilidades interpersonales, comunicación efectiva, liderazgo y trabajo en equipo dentro del ámbito profesional.",
+  "technologies": [
+    "Relaciones Humanas",
+    "Comunicación",
+    "Trabajo en Equipo",
+    "Liderazgo"
+  ],
+  "image": "/images/certificaciones/relaciones-humanas/image.webp",
+  "order": 40
+}

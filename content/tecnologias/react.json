@@ -1,0 +1,12 @@
+{
+  "name": "React",
+  "category": "Frontend",
+  "icon": "/images/tecnologias/react/icon.svg",
+  "level": 3,
+  "years": 1,
+  "description": "Interfaces modernas.",
+  "projects": [
+    "Portafolio Personal"
+  ],
+  "order": 70
+}

@@ -1,6 +1,6 @@
 export interface Technology {
 
-    id: number;
+    id: string;
 
     name: string;
 
@@ -8,12 +8,12 @@ export interface Technology {
 
     icon: string;
 
-    level: 1 | 2 | 3 | 4 | 5;
+    level: number;
 
     years: number;
 
     description: string;
 
-    projects: string[];
+    projects: readonly string[];
 
 }

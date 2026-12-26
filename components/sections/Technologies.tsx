@@ -1,4 +1,4 @@
-import { technologies } from "@/data/technologies";
+import { getTechnologies } from "@/lib/content";
 
 import TechnologyCard from "../cards/TechnologyCard";
 
@@ -16,7 +16,9 @@ const categories = [
 
 ];
 
-export default function Technologies() {
+export default async function Technologies() {
+
+    const technologies = await getTechnologies();
 
     return (
 

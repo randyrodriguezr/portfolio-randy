@@ -1,0 +1,17 @@
+{
+  "degree": "Máster en Desarrollo de Aplicaciones y Servicios Web",
+  "institution": "Universidad Internacional de Valencia",
+  "location": "Valencia, España",
+  "start": "2024",
+  "end": "2026",
+  "description": "Programa de posgrado especializado en arquitecturas web modernas, desarrollo full stack, servicios web, aplicaciones empresariales y tecnologías actuales para el desarrollo de software.",
+  "technologies": [
+    "Laravel",
+    "Angular",
+    "TypeScript",
+    "PostgreSQL",
+    "Docker",
+    "Arquitectura Web"
+  ],
+  "order": 30
+}

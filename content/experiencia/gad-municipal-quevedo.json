@@ -1,0 +1,20 @@
+{
+  "company": "Dirección de Desarrollo Social del Gobierno Autónomo Descentralizado de la Municipalidad de Quevedo",
+  "position": "Desarrollador",
+  "location": "Quevedo, Ecuador",
+  "start": "07/2021",
+  "end": "10/2021",
+  "description": "Desarrollo del proyecto JIT (Juegos Interactivos para Todos) durante las horas de vinculación con la sociedad.",
+  "technologies": [
+    "Vue.js",
+    "PostgreSQL",
+    "Aplicación Web"
+  ],
+  "responsibilities": [
+    "Desarrollo de funcionalidades del proyecto JIT.",
+    "Apoyo en actividades de vinculación con la comunidad.",
+    "Implementación de mejoras en la aplicación."
+  ],
+  "url": "https://fyc.uteq.edu.ec/jit/",
+  "order": 30
+}

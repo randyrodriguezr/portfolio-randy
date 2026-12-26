@@ -1,5 +1,5 @@
 export interface Certification {
-  id: number;
+  id: string;
 
   title: string;
 
@@ -15,15 +15,7 @@ export interface Certification {
 
   description: string;
 
-  technologies: string[];
+  technologies: readonly string[];
 
   image: string;
-
-  thumbnail?: string;
-
-  credentialId?: string;
-
-  credentialUrl?: string;
-
-  skills?: string[];
 }

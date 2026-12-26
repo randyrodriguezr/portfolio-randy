@@ -1,0 +1,39 @@
+{
+  "title": "ERP Empresarial para el Sector Agroindustrial",
+  "subtitle": "ManobandaCorp • Oleorios • Grupo Magroz",
+  "description": "Participación en el desarrollo, implementación y mantenimiento del ERP corporativo utilizado por empresas del sector agroindustrial. Desarrollo de nuevas funcionalidades, soporte técnico y evolución continua del sistema para optimizar los procesos de negocio.",
+  "category": "Empresarial",
+  "location": "Vía El Empalme, Ecuador • San Carlos, Ecuador • Quevedo, Ecuador",
+  "start": "2024",
+  "end": "Actualidad",
+  "technologies": [
+    "Java",
+    "JSF",
+    "PrimeFaces",
+    "SQL Server",
+    "JasperReports",
+    "Apache POI",
+    "Git",
+    "ERP"
+  ],
+  "image": "/images/proyectos/erp-agroindustrial/image.webp",
+  "gallery": [
+    "/images/proyectos/erp-agroindustrial/gallery/0.webp",
+    "/images/proyectos/erp-agroindustrial/gallery/1.webp",
+    "/images/proyectos/erp-agroindustrial/gallery/2.webp"
+  ],
+  "responsibilities": [
+    "Desarrollo de nuevos módulos y funcionalidades del ERP corporativo.",
+    "Análisis e implementación de requerimientos solicitados por las diferentes empresas del grupo.",
+    "Mantenimiento correctivo y evolutivo de módulos existentes.",
+    "Desarrollo y optimización de procedimientos almacenados en SQL Server.",
+    "Generación y mantenimiento de reportes empresariales con JasperReports.",
+    "Soporte técnico y resolución de incidencias reportadas por los usuarios.",
+    "Optimización del rendimiento de consultas y procesos del sistema.",
+    "Capacitación y acompañamiento a usuarios durante la implementación de nuevas funcionalidades.",
+    "Participación en las pruebas funcionales y despliegue de nuevas versiones del ERP.",
+    "Integración de mejoras para los módulos de Recursos Humanos, Inventarios, Kardex, Compras, Contabilidad, Caja y Bodegas."
+  ],
+  "featured": true,
+  "order": 70
+}

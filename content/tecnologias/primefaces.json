@@ -1,0 +1,12 @@
+{
+  "name": "PrimeFaces",
+  "category": "Frameworks",
+  "icon": "/images/tecnologias/primefaces/icon.svg",
+  "level": 5,
+  "years": 5,
+  "description": "Framework JSF.",
+  "projects": [
+    "ERP T4ALL"
+  ],
+  "order": 180
+}

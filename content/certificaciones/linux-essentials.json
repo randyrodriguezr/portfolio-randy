@@ -1,0 +1,17 @@
+{
+  "title": "Partner: NDG Linux Essentials",
+  "institution": "Cisco Networking Academy",
+  "type": "Curso",
+  "location": "Quevedo, Ecuador",
+  "start": "2019",
+  "end": "2019",
+  "description": "Curso enfocado en la administración básica de Linux, comandos esenciales, manejo de archivos, permisos, procesos y fundamentos del sistema operativo.",
+  "technologies": [
+    "Linux",
+    "Bash",
+    "Administración de Sistemas",
+    "CLI"
+  ],
+  "image": "/images/certificaciones/linux-essentials/image.webp",
+  "order": 30
+}

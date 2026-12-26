@@ -1,0 +1,14 @@
+{
+  "name": "SQL Server",
+  "category": "Base de Datos",
+  "icon": "/images/tecnologias/sqlserver/icon.svg",
+  "level": 5,
+  "years": 7,
+  "description": "Motor de Base de Datos.",
+  "projects": [
+    "ERP T4ALL",
+    "Sistema OCR",
+    "Factura Club"
+  ],
+  "order": 200
+}

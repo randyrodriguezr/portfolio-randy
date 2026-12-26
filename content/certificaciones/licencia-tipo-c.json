@@ -1,0 +1,16 @@
+{
+  "title": "Licencia de Conductor Profesional Tipo \"C\"",
+  "institution": "Escuela de Conductores Profesionales de la UTEQ",
+  "type": "Licencia",
+  "location": "Quevedo, Ecuador",
+  "start": "2023",
+  "end": "2023",
+  "description": "Obtención de la licencia profesional Tipo C, que acredita la capacidad para la conducción profesional de vehículos conforme a la normativa vigente.",
+  "technologies": [
+    "Conducción Profesional",
+    "Seguridad Vial",
+    "Normativa de Tránsito"
+  ],
+  "image": "/images/certificaciones/licencia-tipo-c/image.webp",
+  "order": 50
+}

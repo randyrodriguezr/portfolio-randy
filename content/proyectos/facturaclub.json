@@ -1,0 +1,24 @@
+{
+  "title": "Factura Club",
+  "subtitle": "Sistema de Facturación Electrónica",
+  "description": "Participación en el desarrollo frontend de la plataforma Factura Club durante mi estancia en NimbusSoft.",
+  "category": "Empresarial",
+  "company": "NimbusSoft Cía. Ltda.",
+  "location": "Quito, Ecuador",
+  "start": "2021",
+  "end": "2021",
+  "technologies": [
+    "APIs REST",
+    ".NET Core",
+    "SQL Server",
+    "Flutter"
+  ],
+  "image": "/images/proyectos/facturaclub/image.webp",
+  "gallery": [
+    "/images/proyectos/facturaclub/gallery/0.webp"
+  ],
+  "website": "https://www.factura.club/",
+  "responsibilities": [],
+  "featured": true,
+  "order": 20
+}

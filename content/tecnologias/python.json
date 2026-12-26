@@ -1,0 +1,13 @@
+{
+  "name": "Python",
+  "category": "Backend",
+  "icon": "/images/tecnologias/python/icon.svg",
+  "level": 3,
+  "years": 1,
+  "description": "Automatización y Ciencia de Datos.",
+  "projects": [
+    "Análisis de Datos",
+    "Portafolio Personal"
+  ],
+  "order": 50
+}

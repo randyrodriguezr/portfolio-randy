@@ -1,0 +1,21 @@
+{
+  "company": "NimbusSoft Cía. Ltda.",
+  "position": "Desarrollador Frontend",
+  "location": "Quito, Ecuador",
+  "start": "01/2021",
+  "end": "05/2021",
+  "description": "Participación en el desarrollo del proyecto Factura Club, enfocado principalmente en la construcción del frontend de la aplicación web.",
+  "technologies": [
+    ".NET Core",
+    "SQL Server",
+    "Flutter",
+    "APIs REST"
+  ],
+  "responsibilities": [
+    "Desarrollo del frontend del sistema Factura Club.",
+    "Implementación de interfaces de usuario.",
+    "Consumo de servicios REST."
+  ],
+  "url": "https://www.factura.club/",
+  "order": 20
+}

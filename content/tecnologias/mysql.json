@@ -1,0 +1,12 @@
+{
+  "name": "MySQL",
+  "category": "Base de Datos",
+  "icon": "/images/tecnologias/mysql/icon.svg",
+  "level": 4,
+  "years": 5,
+  "description": "Base de datos relacional.",
+  "projects": [
+    "Proyectos Web"
+  ],
+  "order": 220
+}

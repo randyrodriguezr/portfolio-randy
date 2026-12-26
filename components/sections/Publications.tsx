@@ -1,8 +1,10 @@
-import { publications } from "@/data/publications";
+import { getPublications } from "@/lib/content";
 import PublicationCard from "../cards/PublicationCard";
 import SectionTitle from "../ui/SectionTitle";
 
-export default function Publications() {
+export default async function Publications() {
+  const publications = await getPublications();
+
   return (
     <section id="publicaciones">
 

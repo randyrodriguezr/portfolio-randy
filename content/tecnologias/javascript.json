@@ -1,0 +1,14 @@
+{
+  "name": "JavaScript",
+  "category": "Frontend",
+  "icon": "/images/tecnologias/javascript/icon.svg",
+  "level": 5,
+  "years": 7,
+  "description": "Desarrollo Frontend.",
+  "projects": [
+    "Factura Club",
+    "ERP T4ALL",
+    "Portafolio Personal"
+  ],
+  "order": 100
+}

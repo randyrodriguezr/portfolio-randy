@@ -1,5 +1,5 @@
 export interface Education {
-  id: number;
+  id: string;
 
   institution: string;
 
@@ -13,9 +13,5 @@ export interface Education {
 
   description: string;
 
-  technologies: string[];
-
-  image?: string;
-
-  url?: string;
+  technologies: readonly string[];
 }

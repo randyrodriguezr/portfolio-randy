@@ -1,0 +1,23 @@
+{
+  "title": "JIT - Juegos Interactivos para Todos",
+  "subtitle": "Proyecto de Vinculación",
+  "description": "Desarrollo de funcionalidades para el proyecto JIT, orientado a la inclusión mediante juegos interactivos durante las prácticas de vinculación con la sociedad.",
+  "category": "Social",
+  "company": "GAD Municipal de Quevedo",
+  "location": "Quevedo, Ecuador",
+  "start": "2021",
+  "end": "2021",
+  "technologies": [
+    "Vue.js",
+    "PostgreSQL",
+    "Aplicación Web"
+  ],
+  "image": "/images/proyectos/jit/image.webp",
+  "gallery": [
+    "/images/proyectos/jit/gallery/0.webp"
+  ],
+  "website": "https://fyc.uteq.edu.ec/jit/",
+  "responsibilities": [],
+  "featured": false,
+  "order": 40
+}

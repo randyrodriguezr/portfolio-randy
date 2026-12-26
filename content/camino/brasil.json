@@ -1,0 +1,39 @@
+{
+  "title": "Viaje a Brasil",
+  "subtitle": "Río de Janeiro y el Cristo Redentor",
+  "year": "2026",
+  "date": "2026",
+  "location": "Río de Janeiro, Brasil",
+  "category": "Viajes",
+  "icon": "avion",
+  "description": "Viajé a Río de Janeiro y conocí el Cristo Redentor, una de las siete maravillas del mundo moderno.",
+  "details": "En 2026 viajé a Brasil y estuve en Río de Janeiro. Uno de los momentos más especiales fue subir a conocer el Cristo Redentor y ver la ciudad desde las alturas. Fue una experiencia increíble que me permitió conocer otra cultura, otros paisajes y otra forma de vivir.",
+  "image": "/images/camino/brasil/image.webp",
+  "gallery": [
+    "/images/camino/brasil/gallery/0.webp",
+    "/images/camino/brasil/gallery/1.webp",
+    "/images/camino/brasil/gallery/2.webp"
+  ],
+  "learnings": [
+    "Cultura",
+    "Aventura",
+    "Adaptación",
+    "Nuevas perspectivas"
+  ],
+  "stats": [
+    {
+      "label": "País",
+      "value": "Brasil"
+    },
+    {
+      "label": "Ciudad",
+      "value": "Río de Janeiro"
+    },
+    {
+      "label": "Año",
+      "value": "2026"
+    }
+  ],
+  "reflection": "Viajar me recuerda que el mundo es mucho más grande de lo que imaginamos. Estar frente al Cristo Redentor me hizo valorar cada paso que me llevó hasta ahí y me motivó a seguir conociendo nuevos lugares.",
+  "order": 80
+}

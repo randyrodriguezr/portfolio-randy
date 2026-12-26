@@ -1,0 +1,19 @@
+{
+  "name": "Java",
+  "category": "Backend",
+  "icon": "/images/tecnologias/java/icon.svg",
+  "level": 5,
+  "years": 7,
+  "description": "Desarrollo de aplicaciones empresariales con Java.",
+  "projects": [
+    "ERP T4ALL",
+    "Sistema OCR Vehicular",
+    "JIT - Juegos Interactivos para Todos",
+    "Módulo de Recursos Humanos",
+    "Módulo Kardex",
+    "Sistema de Inventario",
+    "Vales de Caja",
+    "Reportes Empresariales"
+  ],
+  "order": 10
+}

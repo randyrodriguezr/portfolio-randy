@@ -1,0 +1,12 @@
+{
+  "name": "Docker",
+  "category": "Herramientas",
+  "icon": "/images/tecnologias/docker/icon.svg",
+  "level": 3,
+  "years": 2,
+  "description": "Contenedores.",
+  "projects": [
+    "Laboratorios"
+  ],
+  "order": 260
+}

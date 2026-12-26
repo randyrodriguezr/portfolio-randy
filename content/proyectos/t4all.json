@@ -1,0 +1,28 @@
+{
+  "title": "ERP T4ALL",
+  "subtitle": "Sistema ERP Empresarial",
+  "description": "Desarrollo y mantenimiento del ERP T4ALL para las empresas del Grupo Manobanda. Participación en el desarrollo de módulos de Recursos Humanos, Contabilidad, Inventario, Kardex, Compras, Bodegas, Caja, Producción y múltiples procesos empresariales.",
+  "category": "Empresarial",
+  "company": "Grupo Manobanda",
+  "location": "Quevedo, Ecuador",
+  "start": "2022",
+  "end": "Actualidad",
+  "technologies": [
+    "Java",
+    "JSF",
+    "PrimeFaces",
+    "SQL Server",
+    "JasperReports",
+    "Git"
+  ],
+  "image": "/images/proyectos/t4all/image.webp",
+  "gallery": [
+    "/images/proyectos/t4all/gallery/0.webp",
+    "/images/proyectos/t4all/gallery/1.webp",
+    "/images/proyectos/t4all/gallery/2.webp",
+    "/images/proyectos/t4all/gallery/3.webp"
+  ],
+  "responsibilities": [],
+  "featured": true,
+  "order": 10
+}

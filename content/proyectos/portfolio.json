@@ -1,0 +1,24 @@
+{
+  "title": "Portafolio Profesional",
+  "subtitle": "Marca Personal",
+  "description": "Desarrollo de un portafolio web moderno para presentar experiencia profesional, proyectos, investigaciones, certificaciones y trayectoria académica.",
+  "category": "Personal",
+  "location": "Ecuador",
+  "start": "2026",
+  "end": "Actualidad",
+  "technologies": [
+    "Next.js",
+    "React",
+    "TypeScript",
+    "Tailwind CSS",
+    "Figma"
+  ],
+  "image": "/images/proyectos/portfolio/image.webp",
+  "gallery": [
+    "/images/proyectos/portfolio/gallery/0.webp"
+  ],
+  "github": "https://github.com/randyrodriguezr/portfolio-randy",
+  "responsibilities": [],
+  "featured": true,
+  "order": 60
+}

@@ -1,0 +1,27 @@
+{
+  "title": "ERP para la Gestión de Inventario",
+  "subtitle": "Trabajo Fin de Máster",
+  "description": "Aplicación web para la planificación de recursos empresariales enfocada en la gestión de inventario. Proyecto desarrollado como Trabajo Fin de Máster.",
+  "category": "Académico",
+  "company": "Universidad Internacional de Valencia",
+  "location": "Valencia, España",
+  "start": "2025",
+  "end": "2026",
+  "technologies": [
+    "Laravel",
+    "Angular",
+    "TypeScript",
+    "PostgreSQL",
+    "Figma",
+    "Visual Paradigm"
+  ],
+  "image": "/images/proyectos/tfm/image.webp",
+  "gallery": [
+    "/images/proyectos/tfm/gallery/0.webp",
+    "/images/proyectos/tfm/gallery/1.webp",
+    "/images/proyectos/tfm/gallery/2.webp"
+  ],
+  "responsibilities": [],
+  "featured": true,
+  "order": 50
+}

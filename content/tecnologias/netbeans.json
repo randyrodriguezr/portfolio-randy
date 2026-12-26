@@ -1,0 +1,12 @@
+{
+  "name": "NetBeans",
+  "category": "Herramientas",
+  "icon": "/images/tecnologias/netbeans/icon.svg",
+  "level": 5,
+  "years": 7,
+  "description": "IDE Java.",
+  "projects": [
+    "ERP T4ALL"
+  ],
+  "order": 280
+}

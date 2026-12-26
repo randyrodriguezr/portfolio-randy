@@ -1,0 +1,12 @@
+{
+  "name": "Photoshop",
+  "category": "Herramientas",
+  "icon": "/images/tecnologias/photoshop/icon.svg",
+  "level": 3,
+  "years": 3,
+  "description": "Edición de imágenes.",
+  "projects": [
+    "Diseño de Interfaces"
+  ],
+  "order": 330
+}

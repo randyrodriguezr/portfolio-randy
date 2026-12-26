@@ -8,6 +8,7 @@ import {
     ArrowRight,
 } from "lucide-react";
 
+import { achievementIcons } from "@/lib/achievement-icons";
 import { Achievement } from "@/types/Achievement";
 
 interface AchievementCardProps {
@@ -26,7 +27,7 @@ export default function AchievementCard({
 
 }: AchievementCardProps) {
 
-    const Icon = achievement.icon;
+    const Icon = achievementIcons[achievement.icon].icon;
 
     return (
 

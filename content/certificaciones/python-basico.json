@@ -1,0 +1,16 @@
+{
+  "title": "Python Nivel Básico",
+  "institution": "Coach Group Ecuador",
+  "type": "Curso",
+  "location": "Ecuador",
+  "start": "2026",
+  "end": "2026",
+  "description": "Curso de introducción al lenguaje de programación Python, enfocado en estructuras básicas, programación secuencial, funciones y resolución de problemas.",
+  "technologies": [
+    "Python",
+    "Programación",
+    "Algoritmos"
+  ],
+  "image": "/images/certificaciones/python-basico/image.webp",
+  "order": 70
+}

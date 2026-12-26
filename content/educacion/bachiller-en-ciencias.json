@@ -1,0 +1,14 @@
+{
+  "degree": "Bachiller en Ciencias",
+  "institution": "Unidad Educativa \"La Maná\"",
+  "location": "La Maná, Ecuador",
+  "start": "2012",
+  "end": "2015",
+  "description": "Formación en ciencias básicas que fortaleció las bases en matemáticas, física y tecnología, despertando el interés por la informática y el desarrollo de software.",
+  "technologies": [
+    "Matemáticas",
+    "Física",
+    "Informática"
+  ],
+  "order": 10
+}

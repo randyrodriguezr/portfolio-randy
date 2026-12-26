@@ -2,9 +2,11 @@ import SectionTitle from "../ui/SectionTitle";
 import Card from "../ui/Card";
 import EducationCard from "../cards/EducationCard";
 
-import { education } from "@/data/education";
+import { getEducation } from "@/lib/content";
 
-export default function Education() {
+export default async function Education() {
+
+    const education = await getEducation();
 
     return (
 

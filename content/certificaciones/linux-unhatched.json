@@ -1,0 +1,17 @@
+{
+  "title": "Partner: NDG Linux Unhatched",
+  "institution": "Cisco Networking Academy",
+  "type": "Curso",
+  "location": "Quevedo, Ecuador",
+  "start": "2019",
+  "end": "2019",
+  "description": "Curso introductorio sobre el sistema operativo Linux, enfocado en conceptos básicos, uso del terminal, estructura del sistema y fundamentos del software de código abierto.",
+  "technologies": [
+    "Linux",
+    "Terminal",
+    "CLI",
+    "Open Source"
+  ],
+  "image": "/images/certificaciones/linux-unhatched/image.webp",
+  "order": 20
+}

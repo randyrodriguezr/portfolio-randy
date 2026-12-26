@@ -1,8 +1,8 @@
-import { LucideIcon } from "lucide-react";
+import type { AchievementIconName } from "@/lib/achievement-icons";
 
 export interface Achievement {
 
-    id: number;
+    id: string;
 
     year: string;
 
@@ -23,7 +23,7 @@ export interface Achievement {
     | "Educación"
     | "Comunidad";
 
-    icon: LucideIcon;
+    icon: AchievementIconName;
 
     location: string;
 
@@ -31,11 +31,11 @@ export interface Achievement {
 
     image: string;
 
-    gallery: string[];
+    gallery: readonly string[];
 
-    learnings: string[];
+    learnings: readonly string[];
 
-    stats: {
+    stats: readonly {
         label: string;
         value: string;
     }[];

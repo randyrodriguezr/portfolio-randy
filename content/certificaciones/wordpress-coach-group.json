@@ -1,0 +1,16 @@
+{
+  "title": "WordPress",
+  "institution": "Coach Group Ecuador",
+  "type": "Curso",
+  "location": "Ecuador",
+  "start": "2026",
+  "end": "2026",
+  "description": "Curso práctico de creación y administración de sitios web con WordPress, abarcando instalación, temas, plugins y personalización de páginas.",
+  "technologies": [
+    "WordPress",
+    "Desarrollo Web",
+    "CMS"
+  ],
+  "image": "/images/certificaciones/wordpress-coach-group/image.webp",
+  "order": 100
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Bootstrap",
+  "category": "Frontend",
+  "icon": "/images/tecnologias/bootstrap/icon.svg",
+  "level": 5,
+  "years": 6,
+  "description": "Framework CSS.",
+  "projects": [
+    "Factura Club",
+    "Sistemas Académicos"
+  ],
+  "order": 130
+}

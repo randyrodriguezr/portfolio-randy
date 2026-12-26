@@ -1,0 +1,12 @@
+{
+  "name": "Next.js",
+  "category": "Frontend",
+  "icon": "/images/tecnologias/nextdotjs/icon.svg",
+  "level": 3,
+  "years": 1,
+  "description": "Aplicaciones React SSR.",
+  "projects": [
+    "Portafolio Personal"
+  ],
+  "order": 80
+}

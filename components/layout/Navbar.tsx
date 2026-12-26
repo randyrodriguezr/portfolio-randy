@@ -90,10 +90,10 @@ export default function Navbar() {
     sm:px-6
     py-3
     flex
-    justify-start
+    justify-between
     sm:justify-center
     items-center
-    gap-4
+    gap-2
     sm:gap-8
     overflow-x-auto
     scrollbar-hide
@@ -136,13 +136,14 @@ export default function Navbar() {
 
       {/* Más allá del código */}
 
-      <div className="h-6 w-px bg-gray-300" />
+      <div className="h-6 w-px shrink-0 bg-gray-300" />
 
       <Link
         href="/beyond-code"
         title="Más allá del código"
         className="
           group
+          shrink-0
           transition
           duration-300
           hover:scale-110
