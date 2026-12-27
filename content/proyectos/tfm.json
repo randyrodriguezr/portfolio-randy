@@ -1,7 +1,7 @@
 {
-  "title": "ERP para la Gestión de Inventario",
+  "title": "ERP SGE: Sistema de Gestión Empresarial",
   "subtitle": "Trabajo Fin de Máster",
-  "description": "Aplicación web para la planificación de recursos empresariales enfocada en la gestión de inventario. Proyecto desarrollado como Trabajo Fin de Máster.",
+  "description": "Aplicación web multiempresa para gestionar un negocio de principio a fin. El menú y la pantalla de inicio cambian según la actividad de cada empresa. Por ejemplo, un consultorio médico, una tienda o un taller de bicicletas ven cada uno sus propios módulos. Incluye inventario, punto de venta, facturación electrónica, cuentas por cobrar y pagar, contabilidad y reportes. Para el área médica tiene agenda, atención clínica y salud ocupacional. Para el taller tiene órdenes de trabajo, turnos, garantías y alquiler de bicicletas. Proyecto desarrollado como Trabajo Fin de Máster.",
   "category": "Académico",
   "company": "Universidad Internacional de Valencia",
   "location": "Valencia, España",
@@ -16,11 +16,7 @@
     "Visual Paradigm"
   ],
   "image": "/images/proyectos/tfm/image.webp",
-  "gallery": [
-    "/images/proyectos/tfm/gallery/0.webp",
-    "/images/proyectos/tfm/gallery/1.webp",
-    "/images/proyectos/tfm/gallery/2.webp"
-  ],
+  "gallery": [],
   "responsibilities": [],
   "featured": true,
   "order": 15
