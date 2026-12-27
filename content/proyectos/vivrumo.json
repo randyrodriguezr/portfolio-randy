@@ -1,0 +1,29 @@
+{
+  "title": "Vivrumo",
+  "subtitle": "App de bienestar que reúne peso, ejercicio, nutrición y sueño",
+  "description": "Vivrumo es una app de bienestar para Android y web, con versión para iPhone en preparación. Permite registrar peso, comidas, agua, sueño y hábitos, seguir entrenamientos guiados y ver el progreso en un panel de indicadores. Incluye recetas, retos semanales, logros e informe mensual en PDF. Importa datos de otras apps mediante archivos CSV, GPX y TCX. Funciona sin cuenta, guarda los datos en el dispositivo y ofrece sincronización opcional mediante una API propia. Actualmente está en desarrollo.",
+  "category": "Personal",
+  "company": "Proyecto personal",
+  "start": "2026",
+  "end": "Actualidad",
+  "technologies": [
+    "Flutter",
+    "Dart",
+    "Drift (SQLite)",
+    "Laravel",
+    "PHP",
+    "PostgreSQL",
+    "Laravel Sanctum",
+    "API REST",
+    "Health Connect"
+  ],
+  "image": "/images/proyectos/vivrumo/image.png",
+  "gallery": [
+    "/images/proyectos/vivrumo/gallery/0.png",
+    "/images/proyectos/vivrumo/gallery/1.png",
+    "/images/proyectos/vivrumo/gallery/2.png"
+  ],
+  "responsibilities": [],
+  "featured": false,
+  "order": 80
+}
