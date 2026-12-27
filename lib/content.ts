@@ -11,7 +11,13 @@ import type { Project } from "@/types/Project";
 import type { Publication } from "@/types/Publication";
 import type { Technology } from "@/types/Technology";
 
-const { collections } = createReader(process.cwd(), keystaticConfig);
+const { collections, singletons } = createReader(process.cwd(), keystaticConfig);
+
+/** Foto de perfil de la portada. */
+export async function getProfilePhoto(): Promise<string> {
+  const { photo } = await singletons.portada.readOrThrow();
+  return photo;
+}
 
 /** Ordena por el campo "Orden" del panel (vacío al final) y usa el nombre del archivo como id. */
 function toSortedItems<T extends { order: number | null }>(

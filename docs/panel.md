@@ -1,6 +1,6 @@
 # Panel de contenido
 
-El panel está en `/keystatic` y permite gestionar educación, experiencia, publicaciones, certificaciones, proyectos, tecnologías y «Mi camino». Los textos se guardan en `content/` y las imágenes en `public/images/`.
+El panel está en `/keystatic` y permite gestionar la foto de la portada, educación, experiencia, publicaciones, certificaciones, proyectos, tecnologías y «Mi camino». Los textos se guardan en `content/` y las imágenes en `public/images/`.
 
 ## Usarlo en tu computadora
 
