@@ -1,0 +1,32 @@
+{
+  "title": "Gestión de Proyectos T4",
+  "subtitle": "Proyectos, tareas y finanzas personales en un solo lugar",
+  "description": "Es un sistema web para organizar el trabajo de un equipo y también lo personal. Cada proyecto tiene un pizarrón con tareas, responsables, fechas y horas. El sistema muestra el avance real frente al planificado y arma el informe semanal en Excel.\n\nTambién permite manejar el plan anual, los requerimientos, las reuniones, las capacitaciones y los casos que llegan por correo. Cada persona tiene además sus tareas y sus finanzas, que nadie más puede ver.\n\nFunciona en la computadora y en el celular.",
+  "category": "Empresarial",
+  "start": "2026",
+  "end": "Actualidad",
+  "technologies": [
+    "Java 8",
+    "JSF 2.2",
+    "PrimeFaces 6.0",
+    " SQL Server",
+    "GlassFish 4.1",
+    "JavaScript",
+    "HTML5",
+    "CSS3"
+  ],
+  "image": "/images/proyectos/gestion-de-proyectos-t4/image.png",
+  "gallery": [
+    "/images/proyectos/gestion-de-proyectos-t4/gallery/0.png",
+    "/images/proyectos/gestion-de-proyectos-t4/gallery/1.png",
+    "/images/proyectos/gestion-de-proyectos-t4/gallery/2.png",
+    "/images/proyectos/gestion-de-proyectos-t4/gallery/3.png",
+    "/images/proyectos/gestion-de-proyectos-t4/gallery/4.png",
+    "/images/proyectos/gestion-de-proyectos-t4/gallery/5.png"
+  ],
+  "responsibilities": [
+    "Definí qué necesitaba el sistema y sus reglas. Revisé y aprobé el diseño de las pantallas y de la base de datos. Dirigí el desarrollo, con apoyo de inteligencia artificial para programar. Instalé y configuré el sistema. Lo probé en computadora y celular, y pedí mejoras."
+  ],
+  "featured": false,
+  "order": 3
+}
