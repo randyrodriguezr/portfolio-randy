@@ -1,7 +1,7 @@
 {
   "title": "ERP T4ALL",
-  "subtitle": "Sistema ERP Empresarial",
-  "description": "Desarrollo y mantenimiento del ERP T4ALL para las empresas del Grupo Manobanda. Participación en el desarrollo de módulos de Recursos Humanos, Contabilidad, Inventario, Kardex, Compras, Bodegas, Caja, Producción y múltiples procesos empresariales.",
+  "subtitle": "La gestión de todo un grupo agrícola en un solo sistema",
+  "description": "Es el sistema web que reúne la gestión del Grupo Manobanda. Permite llevar la contabilidad, los bancos, las cuentas por cobrar y por pagar, el inventario y los recursos humanos.\n\nTambién maneja la báscula, el control de motores, las novedades agrícolas y las evaluaciones. Tiene reportes para apoyar las decisiones de la gerencia.",
   "category": "Empresarial",
   "company": "Grupo Manobanda",
   "location": "Quevedo, Ecuador",
@@ -15,12 +15,19 @@
     "JasperReports",
     "Git"
   ],
-  "image": "/images/proyectos/t4all/image.webp",
+  "image": "/images/proyectos/t4all/image.png",
   "gallery": [
     "/images/proyectos/t4all/gallery/0.webp",
-    "/images/proyectos/t4all/gallery/1.webp"
+    "/images/proyectos/t4all/gallery/1.webp",
+    "/images/proyectos/t4all/gallery/2.png",
+    "/images/proyectos/t4all/gallery/3.png"
   ],
-  "responsibilities": [],
+  "responsibilities": [
+    "Desarrollo y mantenimiento de módulos del ERP.",
+    "Creación de reportes.",
+    "Soporte a los usuarios.",
+    "Diseño y dirección del módulo de gestión de proyectos, con apoyo de inteligencia artificial para programar."
+  ],
   "featured": true,
   "order": 10
 }
