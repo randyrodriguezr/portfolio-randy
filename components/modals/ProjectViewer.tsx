@@ -11,33 +11,23 @@ import {
   GitBranch,
 } from "lucide-react";
 
+import { formatPeriod } from "@/lib/dates";
 import { Project } from "@/types/Project";
 
+import { primaryButton, secondaryButton } from "../ui/button-styles";
+
 interface ProjectViewerProps {
-  open: boolean;
   project: Project | null;
   onClose: () => void;
 }
 
 export default function ProjectViewer({
-  open,
   project,
   onClose,
 }: ProjectViewerProps) {
 
-  const [selectedImage, setSelectedImage] = useState<string>("");
-
-
-  useEffect(() => {
-
-    if (!project) {
-      setSelectedImage("");
-      return;
-    }
-
-    setSelectedImage(project.image ?? "");
-
-  }, [project]);
+  const [selectedImage, setSelectedImage] = useState(project?.image ?? "");
+  const open = project !== null;
 
 
   useEffect(() => {
@@ -75,7 +65,7 @@ export default function ProjectViewer({
 
 
 
-  if (!open || !project) {
+  if (!project) {
     return null;
   }
 
@@ -108,11 +98,14 @@ export default function ProjectViewer({
           bg-white
           shadow-2xl
         "
+        role="dialog"
+        aria-modal="true"
+        aria-label={project.title}
         onClick={(e)=>e.stopPropagation()}
       >
 
 
-        <header className="flex items-center justify-between gap-4 border-b p-4 sm:p-6">
+        <header className="flex items-center justify-between gap-4 border-b border-line p-4 sm:p-6">
 
           <h2 className="text-lg sm:text-2xl font-bold">
             {project.title}
@@ -121,6 +114,7 @@ export default function ProjectViewer({
 
           <button
             onClick={onClose}
+            aria-label="Cerrar"
             className="shrink-0 rounded-lg p-2 hover:bg-gray-100"
           >
             <X size={20} />
@@ -174,7 +168,7 @@ export default function ProjectViewer({
                 <button
                   key={img}
                   onClick={()=>setSelectedImage(img)}
-                  className="relative h-16 w-24 sm:h-24 sm:w-36 flex-shrink-0 overflow-hidden rounded-lg border"
+                  className="relative h-16 w-24 sm:h-24 sm:w-36 flex-shrink-0 overflow-hidden rounded-lg border border-line"
                 >
 
                   <Image
@@ -196,7 +190,7 @@ export default function ProjectViewer({
 
 
 
-          <aside className="border-t lg:border-t-0 lg:border-l p-4 sm:p-6">
+          <aside className="border-t border-line lg:border-t-0 lg:border-l p-4 sm:p-6">
 
             <h3 className="text-lg sm:text-xl font-semibold">
               {project.subtitle}
@@ -238,7 +232,7 @@ export default function ProjectViewer({
 
                 <CalendarRange size={18} className="shrink-0" />
 
-                {project.start} - {project.end}
+                {formatPeriod(project.start, project.end)}
 
               </div>
 
@@ -276,6 +270,39 @@ export default function ProjectViewer({
 
 
             </div>
+
+
+            {(project.website || project.github) && (
+
+              <div className="mt-6 sm:mt-8 flex flex-wrap gap-3">
+
+                {project.website && (
+                  <a
+                    href={project.website}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className={`${primaryButton} gap-2`}
+                  >
+                    <ExternalLink size={18} />
+                    Visitar sitio
+                  </a>
+                )}
+
+                {project.github && (
+                  <a
+                    href={project.github}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className={`${secondaryButton} gap-2`}
+                  >
+                    <GitBranch size={18} />
+                    GitHub
+                  </a>
+                )}
+
+              </div>
+
+            )}
 
 
           </aside>

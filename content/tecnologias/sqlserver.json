@@ -10,5 +10,6 @@
     "Sistema OCR",
     "Factura Club"
   ],
+  "featured": true,
   "order": 200
 }

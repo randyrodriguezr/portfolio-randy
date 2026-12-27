@@ -1,6 +1,6 @@
 # Panel de contenido
 
-El panel está en <https://helpful-daffodil-80c2a8.netlify.app/keystatic> y permite gestionar educación, experiencia, publicaciones, certificaciones, proyectos, tecnologías y «Mi camino». Los textos se guardan en `content/` y las imágenes en `public/images/`.
+El panel está en <https://helpful-daffodil-80c2a8.netlify.app/keystatic> y permite gestionar la foto de la portada, educación, experiencia, publicaciones, certificaciones, proyectos, tecnologías y «Mi camino». Los textos se guardan en `content/` y las imágenes en `public/images/`.
 
 Dos sitios de Netlify publican este repositorio y ambos se actualizan con cada cambio en `main`:
 

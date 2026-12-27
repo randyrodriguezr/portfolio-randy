@@ -1,128 +1,44 @@
 import { getTechnologies } from "@/lib/content";
 
-import TechnologyCard from "../cards/TechnologyCard";
+import Section from "../ui/Section";
 
-const categories = [
-
-    "Backend",
-
-    "Frontend",
-
-    "Frameworks",
-
-    "Base de Datos",
-
-    "Herramientas",
-
-];
+const categories = ["Backend", "Frontend", "Frameworks", "Base de Datos", "Herramientas"];
 
 export default async function Technologies() {
+  const technologies = await getTechnologies();
+  const featured = technologies.filter((technology) => technology.featured);
 
-    const technologies = await getTechnologies();
+  return (
+    <Section id="tecnologias" title="Tecnologías" tone="soft">
+      {featured.length > 0 && (
+        <ul className="grid grid-cols-2 gap-6 lg:grid-cols-4 lg:gap-8">
+          {featured.map(({ id, name, years }) => (
+            <li key={id} className="flex flex-col gap-0.5 border-t-[3px] border-brand pt-4">
+              <strong className="text-xl font-semibold leading-tight lg:text-2xl">{name}</strong>
+              <span className="text-base text-muted">
+                {years} {years === 1 ? "año" : "años"}
+              </span>
+            </li>
+          ))}
+        </ul>
+      )}
 
-    return (
-
-        <section
-            id="technologies"
-            className="space-y-12"
-        >
-
-            {/* Encabezado */}
-
-            <div className="text-center">
-
-                <h2
-                    className="
-                        text-2xl
-                        sm:text-3xl
-                        font-bold
-                    "
-                >
-                    Tecnologías
-                </h2>
-
-                <p
-                    className="
-                        mt-2
-                        text-sm
-                        text-gray-500
-                    "
-                >
-                    Tecnologías, frameworks y herramientas que utilizo
-                    para desarrollar soluciones de software.
-                </p>
-
-            </div>
-
-            {/* Categorías */}
-
-            {
-
-                categories.map((category) => (
-
-                    <div
-                        key={category}
-                        className="space-y-5"
-                    >
-
-                        <h3
-                            className="
-                                text-lg
-                                font-bold
-                                border-l-4
-                                border-green-500
-                                pl-3
-                            "
-                        >
-
-                            {category}
-
-                        </h3>
-
-                        <div
-                            className="
-                                grid
-                                gap-4
-                                grid-cols-2
-                                sm:grid-cols-3
-                                lg:grid-cols-4
-                                xl:grid-cols-5
-                            "
-                        >
-
-                            {
-
-                                technologies
-
-                                    .filter(
-                                        (technology) =>
-                                            technology.category === category
-                                    )
-
-                                    .map((technology) => (
-
-                                        <TechnologyCard
-
-                                            key={technology.id}
-
-                                            technology={technology}
-
-                                        />
-
-                                    ))
-
-                            }
-
-                        </div>
-
-                    </div>
-
-                ))
-
-            }
-
-        </section>
-
-    );
-
+      <dl>
+        {categories.map((category) => (
+          <div
+            key={category}
+            className="grid gap-x-10 border-t border-line py-3.5 md:grid-cols-[200px_1fr]"
+          >
+            <dt className="font-semibold">{category}</dt>
+            <dd className="text-muted">
+              {technologies
+                .filter((technology) => technology.category === category)
+                .map(({ name }) => name)
+                .join(", ")}
+            </dd>
+          </div>
+        ))}
+      </dl>
+    </Section>
+  );
 }

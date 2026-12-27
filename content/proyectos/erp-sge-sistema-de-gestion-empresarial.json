@@ -1,0 +1,30 @@
+{
+  "title": "TIAAPP: gestión de encomiendas para Transportes TIA",
+  "subtitle": "Gestión de encomiendas para Transportes TIA",
+  "description": "Aplicación web para que una empresa de transporte interprovincial registre, facture y controle el envío de encomiendas entre sus oficinas.",
+  "category": "Empresarial",
+  "location": "Quevedo, Ecuador",
+  "start": "2018",
+  "end": "2018",
+  "technologies": [
+    "Java (JSP y Servlets)",
+    "PostgreSQL",
+    "JasperReports",
+    "JavaScript",
+    "jQuery",
+    "Bootstrap",
+    "GlassFish"
+  ],
+  "image": "/images/proyectos/erp-sge-sistema-de-gestion-empresarial/image.png",
+  "gallery": [
+    "/images/proyectos/erp-sge-sistema-de-gestion-empresarial/gallery/0.png",
+    "/images/proyectos/erp-sge-sistema-de-gestion-empresarial/gallery/1.png",
+    "/images/proyectos/erp-sge-sistema-de-gestion-empresarial/gallery/2.png",
+    "/images/proyectos/erp-sge-sistema-de-gestion-empresarial/gallery/3.png",
+    "/images/proyectos/erp-sge-sistema-de-gestion-empresarial/gallery/4.png",
+    "/images/proyectos/erp-sge-sistema-de-gestion-empresarial/gallery/5.png",
+    "/images/proyectos/erp-sge-sistema-de-gestion-empresarial/gallery/6.png"
+  ],
+  "responsibilities": [],
+  "featured": false
+}

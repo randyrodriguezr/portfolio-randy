@@ -1,0 +1,25 @@
+{
+  "title": "TEO: Talento, Energía y Objetivos",
+  "subtitle": "Aplicación de estudio sin internet",
+  "description": "Aplicación web instalable (PWA) para estudiar en sesiones cortas, incluso sin conexión. Organiza las lecciones en una ruta con avance e incluye resúmenes, cuestionarios, tarjetas de memoria, práctica de escucha en inglés, exámenes de prueba y progreso semanal. Los datos se guardan en el dispositivo.",
+  "category": "Personal",
+  "location": "Ecuador",
+  "start": "2026",
+  "end": "Actualidad",
+  "technologies": [
+    "Vue 3",
+    "TypeScript",
+    "Vite",
+    "PWA",
+    "Dexie",
+    "IndexedDB"
+  ],
+  "image": "/images/proyectos/teo-talento-energia-y-objetivos/image.png",
+  "gallery": [
+    "/images/proyectos/teo-talento-energia-y-objetivos/gallery/0.png",
+    "/images/proyectos/teo-talento-energia-y-objetivos/gallery/1.png"
+  ],
+  "responsibilities": [],
+  "featured": false,
+  "order": 90
+}

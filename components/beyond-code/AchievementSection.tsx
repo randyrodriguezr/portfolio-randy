@@ -1,129 +1,72 @@
 "use client";
 
+import Image from "next/image";
 import { useState } from "react";
 
-import SectionTitle from "../ui/SectionTitle";
+import { focusClass, sortByNewest } from "@/lib/achievements";
+import type { Achievement } from "@/types/Achievement";
 
-import AchievementTimelineItem from "./AchievementTimelineItem";
+import Section from "../ui/Section";
+import { textLink } from "../ui/button-styles";
 import AchievementModal from "./AchievementModal";
 
-import { Achievement } from "@/types/Achievement";
-
-// Extrae el primer año numérico de un string (soporta "2025", "2022 - Actualidad", etc.)
-function getYear(year: string): number {
-
-    const match = year.match(/\d{4}/);
-
-    return match ? parseInt(match[0], 10) : 0;
-
-}
-
 interface AchievementSectionProps {
-
-    achievements: Achievement[];
-
+  achievements: Achievement[];
 }
 
-export default function AchievementSection({
-    achievements,
-}: AchievementSectionProps) {
+export default function AchievementSection({ achievements }: AchievementSectionProps) {
+  const sorted = sortByNewest(achievements);
+  const [activeIndex, setActiveIndex] = useState<number | null>(null);
 
-    const sortedAchievements = [...achievements].sort(
-        (a, b) => getYear(b.year) - getYear(a.year)
-    );
-
-    const [activeIndex, setActiveIndex] =
-        useState<number | null>(null);
-
-    return (
-
-        <section
-            id="achievements"
-            className="
-                relative
-                mx-auto
-                max-w-4xl
-                py-10
-            "
-        >
-
-            <SectionTitle
-
-                title="Mi camino"
-
-                subtitle="Cada experiencia representa un desafío, un aprendizaje y un paso más en mi crecimiento personal."
-
-            />
-
-            <div
-                className="
-                    relative
-                    mt-20
-                "
-            >
-
-                {/* Línea central */}
-
-                <div
-                    style={{ zIndex: -1 }}
-                    className="
-                        absolute
-                        left-1/2
-                        top-0
-                        -translate-x-1/2
-                        h-full
-                        w-1
-                        rounded-full
-                        bg-gradient-to-b
-                        from-green-600
-                        via-green-400
-                        to-green-200
-                    "
-                />
-
-                <div
-                    style={{ zIndex: 1 }}
-                    className="relative space-y-2"
-                >
-
-                    {
-
-                        sortedAchievements.map((achievement, index) => (
-
-                            <AchievementTimelineItem
-
-                                key={achievement.id}
-
-                                achievement={achievement}
-
-                                isLast={
-                                    index === sortedAchievements.length - 1
-                                }
-
-                                onClick={() =>
-                                    setActiveIndex(index)
-                                }
-
-                            />
-
-                        ))
-
-                    }
-
-                </div>
-
+  return (
+    <Section id="mi-camino" title="Mi camino">
+      <ol className="flex flex-col gap-12 lg:gap-16">
+        {sorted.map((achievement, index) => (
+          <li
+            key={achievement.id}
+            id={achievement.id}
+            className="grid scroll-mt-6 gap-5 md:grid-cols-2 md:items-center md:gap-10 lg:gap-16"
+          >
+            <div className="relative aspect-[3/2] overflow-hidden rounded-[20px] bg-soft">
+              <Image
+                src={achievement.image}
+                alt=""
+                fill
+                sizes="(min-width: 768px) 50vw, 100vw"
+                className={`object-cover ${focusClass[achievement.focus]}`}
+              />
             </div>
+            <div className="flex flex-col items-start gap-3">
+              <p className="text-base text-muted">
+                {achievement.date} · {achievement.location}
+              </p>
+              <div>
+                <h3 className="text-2xl font-semibold leading-tight lg:text-[32px]">
+                  {achievement.title}
+                </h3>
+                <p className="mt-1 font-medium text-brand">{achievement.subtitle}</p>
+              </div>
+              <p className="max-w-[56ch] text-muted">{achievement.description}</p>
+              <button
+                type="button"
+                aria-label={`Ver experiencia: ${achievement.title}`}
+                onClick={() => setActiveIndex(index)}
+                className={textLink}
+              >
+                Ver experiencia
+              </button>
+            </div>
+          </li>
+        ))}
+      </ol>
 
-            <AchievementModal
-                open={activeIndex !== null}
-                achievements={sortedAchievements}
-                activeIndex={activeIndex ?? 0}
-                onClose={() => setActiveIndex(null)}
-                onNavigate={(index) => setActiveIndex(index)}
-            />
-
-        </section>
-
-    );
-
+      <AchievementModal
+        open={activeIndex !== null}
+        achievements={sorted}
+        activeIndex={activeIndex ?? 0}
+        onClose={() => setActiveIndex(null)}
+        onNavigate={setActiveIndex}
+      />
+    </Section>
+  );
 }
