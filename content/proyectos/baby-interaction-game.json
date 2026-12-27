@@ -1,0 +1,33 @@
+{
+  "title": "Baby Interaction Game",
+  "subtitle": "Juego Educativo Infantil",
+  "description": "Aplicación Android para que los más pequeños aprendan palabras en español e inglés jugando. Incluye 136 palabras con dibujos y voz, 15 juegos y actividades, álbum de pegatinas, perfiles por niño y una zona para adultos con el progreso. Funciona sin internet.",
+  "category": "Personal",
+  "location": "Quevedo, Ecuador",
+  "start": "2021",
+  "end": "2021",
+  "technologies": [
+    "Android Studio",
+    "Java",
+    "Android SDK",
+    "Gradle",
+    "JUnit",
+    "Robolectric",
+    "Git"
+  ],
+  "image": "/images/proyectos/baby-interaction-game/image.webp",
+  "gallery": [
+    "/images/proyectos/baby-interaction-game/gallery/0.webp",
+    "/images/proyectos/baby-interaction-game/gallery/1.webp",
+    "/images/proyectos/baby-interaction-game/gallery/2.webp",
+    "/images/proyectos/baby-interaction-game/gallery/3.webp",
+    "/images/proyectos/baby-interaction-game/gallery/4.webp",
+    "/images/proyectos/baby-interaction-game/gallery/5.webp"
+  ],
+  "github": "https://github.com/randyrodriguezr/AppBabyInteractionGame",
+  "responsibilities": [
+    "Diseño y desarrollo de la aplicación Android. Creación de juegos educativos en español e inglés. Diseño de una interfaz amigable para niños. Pruebas automáticas y mantenimiento."
+  ],
+  "featured": false,
+  "order": 100
+}
