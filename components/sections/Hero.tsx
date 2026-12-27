@@ -1,11 +1,12 @@
 import Image from "next/image";
 
-import { getExperiences, getProjects, getPublications } from "@/lib/content";
+import { getExperiences, getProfilePhoto, getProjects, getPublications } from "@/lib/content";
 
 import { primaryButton, secondaryButton } from "../ui/button-styles";
 
 export default async function Hero() {
-  const [experiences, projects, publications] = await Promise.all([
+  const [photo, experiences, projects, publications] = await Promise.all([
+    getProfilePhoto(),
     getExperiences(),
     getProjects(),
     getPublications(),
@@ -27,10 +28,10 @@ export default async function Hero() {
     <section className="px-5 pb-12 pt-6 md:px-10 lg:px-16 lg:pb-[88px] lg:pt-16">
       <div className="mx-auto flex max-w-[1200px] flex-col gap-5 lg:flex-row lg:items-center lg:gap-16">
         <Image
-          src="/profile/profile.jpg"
-          alt="Randy Rodríguez con camisa blanca y corbata"
-          width={502}
-          height={624}
+          src={photo}
+          alt="Randy Rodríguez"
+          width={880}
+          height={1100}
           priority
           sizes="(min-width: 1024px) 320px, 144px"
           className="size-36 rounded-2xl object-cover object-[50%_30%] lg:order-last lg:aspect-[4/5] lg:h-auto lg:w-80 lg:rounded-[20px]"

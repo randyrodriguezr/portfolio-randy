@@ -1,4 +1,4 @@
-import { collection, config, fields } from "@keystatic/core";
+import { collection, config, fields, singleton } from "@keystatic/core";
 
 import { achievementIcons, type AchievementIconName } from "@/lib/achievement-icons";
 
@@ -64,6 +64,7 @@ export default config({
   ui: {
     brand: { name: "Portafolio Randy" },
     navigation: [
+      "portada",
       "educacion",
       "experiencia",
       "publicaciones",
@@ -72,6 +73,23 @@ export default config({
       "tecnologias",
       "camino",
     ],
+  },
+  singletons: {
+    portada: singleton({
+      label: "Portada",
+      path: "content/portada",
+      format: "json",
+      schema: {
+        photo: fields.image({
+          label: "Foto de perfil",
+          description:
+            "Se ve mejor una foto vertical (4:5) en JPG, PNG o WebP. En celulares se recorta en cuadrado.",
+          directory: "public/images/portada",
+          publicPath: "/images/portada/",
+          validation: { isRequired: true },
+        }),
+      },
+    }),
   },
   collections: {
     educacion: collection({
