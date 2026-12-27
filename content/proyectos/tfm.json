@@ -16,7 +16,9 @@
     "Visual Paradigm"
   ],
   "image": "/images/proyectos/tfm/image.webp",
-  "gallery": [],
+  "gallery": [
+    "/images/proyectos/tfm/gallery/0.png"
+  ],
   "responsibilities": [],
   "featured": true,
   "order": 15
