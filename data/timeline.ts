@@ -127,7 +127,7 @@ export const timeline: Timeline[] = [
             "Una experiencia que combinó turismo, naturaleza y montañismo.",
 
         details:
-            "Durante mi viaje conocí diversos lugares de Bolivia y tuve la oportunidad de realizar el ascenso al Huayna Potosí.",
+            "Durante mi viaje conocí diversos lugares de Bolivia y tuve la oportunidad de intentar el ascenso al Huayna Potosí.",
 
         location: "Bolivia",
 
@@ -160,7 +160,7 @@ export const timeline: Timeline[] = [
 
         title: "Ascenso al Huayna Potosí",
 
-        subtitle: "5222 msnm",
+        subtitle: "5.222 msnm",
 
         icon: Mountain,
 
@@ -170,7 +170,7 @@ export const timeline: Timeline[] = [
             "Uno de los retos físicos y mentales más importantes de mi vida.",
 
         details:
-            "Logré alcanzar la cima del Huayna Potosí, ubicado a 5.222 metros sobre el nivel del mar, superando las exigencias físicas de la altura y las condiciones de montaña.",
+            "Intenté subir el Huayna Potosí y llegué hasta los 5.222 metros sobre el nivel del mar. No alcancé la cumbre, que está a 6.088 metros.",
 
         location: "La Paz, Bolivia",
 
@@ -186,7 +186,7 @@ export const timeline: Timeline[] = [
         stats: [
             {
                 label: "Altitud",
-                value: "5222 msnm"
+                value: "5.222 msnm"
             },
             {
                 label: "País",
