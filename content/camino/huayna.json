@@ -1,13 +1,13 @@
 {
   "title": "Ascenso al Huayna Potosí",
-  "subtitle": "5222 msnm",
+  "subtitle": "5.222 msnm",
   "year": "2025",
   "date": "2025",
   "location": "La Paz, Bolivia",
   "category": "Montañismo",
   "icon": "montana",
   "description": "Uno de los mayores desafíos físicos y mentales que he vivido.",
-  "details": "Alcancé la cumbre del Huayna Potosí, ubicada a 5.222 metros sobre el nivel del mar. La expedición requirió preparación física, adaptación a la altura y trabajo en equipo para superar las exigentes condiciones de montaña.",
+  "details": "Intenté subir el Huayna Potosí y llegué hasta los 5.222 metros sobre el nivel del mar. No alcancé la cumbre, que está a 6.088 metros: no estaba aclimatado y, por falta de tiempo, traté de hacerlo en un solo día.",
   "image": "/images/camino/huayna/image.webp",
   "gallery": [
     "/images/camino/huayna/gallery/0.webp",
@@ -24,14 +24,14 @@
   "stats": [
     {
       "label": "Altitud",
-      "value": "5222 msnm"
+      "value": "5.222 msnm"
     },
     {
       "label": "País",
       "value": "Bolivia"
     }
   ],
-  "reflection": "Llegar a la cumbre del Huayna Potosí me mostró que los límites que me impongo suelen ser más mentales que reales. El trabajo en equipo con el grupo de expedición fue clave para lograrlo.",
+  "reflection": "No llegar a la cumbre del Huayna Potosí me enseñó que las ganas no reemplazan la preparación: la altura necesita tiempo para adaptarse. El apoyo del grupo de expedición fue clave para llegar hasta donde llegué.",
   "featured": true,
   "focus": "centro",
   "order": 20
